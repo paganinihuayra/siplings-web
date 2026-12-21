@@ -281,6 +281,14 @@
       "size": 57512,
       "sha256": "3fb62f5d7e0bda3c93544741a3f02300863bf2657e3ffe2a3ab46f1fecbf23ef"
     },
+    "assets/homes/gin/flooring.webp": {
+      "size": 186412,
+      "sha256": "e66f40612eae1012ea7b5614298a6142167dbbdc8ca5500010e52445bc9ca24d"
+    },
+    "assets/homes/gin/wallpaper.webp": {
+      "size": 348490,
+      "sha256": "7e2ea2ad856845898386782958803e8b962988c6f435d17a54a4b4d96b8b4b88"
+    },
     "assets/homes/rum/backdrop.webp": {
       "size": 219404,
       "sha256": "c473c341db3877bd69859102209ec14d8565041f12326190bdeadc9739e64c74"
@@ -288,6 +296,10 @@
     "assets/homes/rum/bed.webp": {
       "size": 47656,
       "sha256": "2d032e350676d8dd24e3177c5942026cdd94a02feea0757d032c5b241a7281bc"
+    },
+    "assets/homes/rum/flooring.webp": {
+      "size": 110630,
+      "sha256": "3924cc7535a152cc9a26ee7ff6dc21b4694ece4e0206be807dd673e192f3e4d6"
     },
     "assets/homes/rum/wallpaper.webp": {
       "size": 182878,
@@ -300,6 +312,14 @@
     "assets/homes/tequila/bed.webp": {
       "size": 50734,
       "sha256": "ee153cf4b8224798a1f646b49e1ec82282c99fc1de7f57e6efc9f4ccc59d7315"
+    },
+    "assets/homes/tequila/flooring.webp": {
+      "size": 273868,
+      "sha256": "59226460ace52347be1cf9f7d42619d8c70eda781e56ef020b4c84864351c9f7"
+    },
+    "assets/homes/tequila/wallpaper.webp": {
+      "size": 419734,
+      "sha256": "624725f3864a1a9489ed7f0dcb12167e201e77ef55d6ed486994e6f48af4c94b"
     },
     "assets/homes/vodka/backdrop.webp": {
       "size": 171492,
@@ -341,6 +361,30 @@
       "size": 46416,
       "sha256": "bbaf704807e257b1c0341f0670247a81fb720a4c18899b203c81fcd8a6601cfe"
     },
+    "assets/homes/wine/flooring.webp": {
+      "size": 216978,
+      "sha256": "2f42f8ed5413c6050b773cad51c1c94283433d05dbda92e43d6d97691a5b3330"
+    },
+    "assets/homes/wine/wallpaper.webp": {
+      "size": 259924,
+      "sha256": "aa10ba319461ec74eaad00152a773459148e68ffda313afd504ca80e02333c7d"
+    },
+    "assets/items/agave-planter.r90.webp": {
+      "size": 9774,
+      "sha256": "9b0b85f38545901188fa3efbcc9041ebc05f777c20d90cbc44e33241a133e8e7"
+    },
+    "assets/items/agave-planter.webp": {
+      "size": 10644,
+      "sha256": "67f3486f8441298fb5202d9e7c94dbadf2eb59a81754a5d54b6b433a8009fec5"
+    },
+    "assets/items/barrel-stave-armchair.r90.webp": {
+      "size": 12216,
+      "sha256": "00c08c3adb1cece56f82c9e03377228ecbea8ddb276b887945373907d3cec2cd"
+    },
+    "assets/items/barrel-stave-armchair.webp": {
+      "size": 10954,
+      "sha256": "4a90b4f5d32cb05745f1d410c2832dca8d768d4f56dab8f0cea0259c14b2bd7b"
+    },
     "assets/items/barrel-stool.r90.webp": {
       "size": 9542,
       "sha256": "1bdd9ed2b62e1536c46626fc7fd66f55303150a1559a4eed8f422028950f4047"
@@ -348,6 +392,10 @@
     "assets/items/barrel-stool.webp": {
       "size": 9556,
       "sha256": "8fe917ed8f9badcfc3c3cd79c5af0b5270d4291989b97bc2f4b705df9cb37865"
+    },
+    "assets/items/cobblestone-yard-floor.webp": {
+      "size": 117676,
+      "sha256": "39d0836e6c4cd5972db8132e8187ec9bd780c37d8da12d0b3a21e0f3478b66f2"
     },
     "assets/items/copper-kettle-fountain.r90.webp": {
       "size": 43072,
@@ -361,9 +409,49 @@
       "size": 38572,
       "sha256": "15ed9b4a3e2d350a9759384cca4a9ea1b7d85113f1f0397402a5bd358a9a0c78"
     },
+    "assets/items/crackling-hearth.webp": {
+      "size": 19458,
+      "sha256": "c33977f7c9a6594bc5a84464fa998640576a7dbf30c8259cb5f96769ab52324f"
+    },
+    "assets/items/driftwood-hammock.r90.webp": {
+      "size": 23332,
+      "sha256": "691b931fc671b022f22f9c038c05a4d75aa1670a535fed559da27a3edd2739fc"
+    },
+    "assets/items/driftwood-hammock.webp": {
+      "size": 19940,
+      "sha256": "8b35e7c141d06e07044f2cd968d1b7e1c11a3361e6f62862220e904dfbf6b31c"
+    },
     "assets/items/floor-cushion.webp": {
       "size": 10034,
       "sha256": "1b4ac2b889d3ac3eaba44beb891487bb55280241d4953fc05701ae1fb2e611a2"
+    },
+    "assets/items/frozen-pond-rink.webp": {
+      "size": 22858,
+      "sha256": "9f73eb591de964ce43a0f2c699ae1a9b26ad2de650994353d70abf511cc8ad31"
+    },
+    "assets/items/glass-pane-wallpaper.webp": {
+      "size": 103960,
+      "sha256": "789984d2ac1e0b188bbd214cd7b566fa41fbe31ddc79d43e09eec4bdf56d8427"
+    },
+    "assets/items/grape-arbor-archway.r90.webp": {
+      "size": 23638,
+      "sha256": "036b9d4395a41d916d576512d6777105894938534c75c736fc80525adcac82ed"
+    },
+    "assets/items/grape-arbor-archway.webp": {
+      "size": 18814,
+      "sha256": "d515d50ab6807757e890b6ee9136e2fb67c9f15d35b6c9391a49e299d9ee77e8"
+    },
+    "assets/items/grape-stomp-tub.webp": {
+      "size": 7604,
+      "sha256": "89063daf43f6c22e6f1229199b9a85b54b742c80121d0ce143edd46c6cadb05f"
+    },
+    "assets/items/herb-pot-shelf.r90.webp": {
+      "size": 32162,
+      "sha256": "638830cc19662f425b96d4b119e7204482a361deedbd283886a4e4f5db64d472"
+    },
+    "assets/items/herb-pot-shelf.webp": {
+      "size": 21922,
+      "sha256": "0966f86911393948297375e7fdea2b236b147850442eae711bb02c0aab6c0b32"
     },
     "assets/items/hop-vine-trellis.r90.webp": {
       "size": 33238,
@@ -373,9 +461,17 @@
       "size": 33122,
       "sha256": "c9a2e368ce66a43a0d90ece5ab3df445ec1709de4d2f78037f43efc892345215"
     },
+    "assets/items/northern-lights-wallpaper.webp": {
+      "size": 113438,
+      "sha256": "a44bcedc0475d1aaf930f5f76962ca283fbebe116a5dc66d3b345da74234c163"
+    },
     "assets/items/oak-floorboards.webp": {
       "size": 112312,
       "sha256": "768d5e68216fb07bfd86b765a3f3b188cb227c9a6f31ca62bc452ad8a48b2f54"
+    },
+    "assets/items/papel-picado-garland.webp": {
+      "size": 32594,
+      "sha256": "a37e43756d50f7c04adc6b11caca0b37910a23573ce1d5600ac471e7531008d8"
     },
     "assets/items/picnic-table.r90.webp": {
       "size": 49190,
@@ -385,6 +481,10 @@
       "size": 43432,
       "sha256": "12aa9335527653c7eeef961df731d4fc97ab7ff28006119076de93a0fe2c2033"
     },
+    "assets/items/plain-plaster-wallpaper.webp": {
+      "size": 96518,
+      "sha256": "dab3ffc80aa5e9b8e11f2f0e5ffab1a47611c928a4edf86c044ef33205ee9ca6"
+    },
     "assets/items/potted-fern.r90.webp": {
       "size": 15526,
       "sha256": "9697cc9b2cfb1f03bf422f7205efef8eef9126cb9fe5ac243695c517b16d4aa3"
@@ -392,6 +492,14 @@
     "assets/items/potted-fern.webp": {
       "size": 15540,
       "sha256": "452b2edceed995f05e02e7efef3957365d0426231eefaeb687108700aea55d2e"
+    },
+    "assets/items/potting-bench.r90.webp": {
+      "size": 27112,
+      "sha256": "01a4b530e450a1599b8555726aedd83a5f9199c7695cee580596f468d40e9666"
+    },
+    "assets/items/potting-bench.webp": {
+      "size": 24242,
+      "sha256": "1d8b671909e6629dae3c612b251989435b5133b22df3c9fdebf63c31ef72aa44"
     },
     "assets/items/pretzel-basket.r90.webp": {
       "size": 12404,
@@ -409,9 +517,41 @@
       "size": 8432,
       "sha256": "3d1689b5e14e4eb5b1829ffe16f754c27f231374cc5405b22426c55b3ec7fdf8"
     },
+    "assets/items/sandy-boardwalk-floor.webp": {
+      "size": 120818,
+      "sha256": "d94689ce7cb931b391fd4722810d462ba2098b46a55918ff5f5fe2558b31fe42"
+    },
+    "assets/items/ships-wheel.webp": {
+      "size": 13538,
+      "sha256": "1d014da2c37291d5ec8088819eb4f2b98d16232b90dad38d0d442ddc1bb51bfa"
+    },
+    "assets/items/snowflake-rug.r90.webp": {
+      "size": 37042,
+      "sha256": "213c53a985752f49796c6b9ccea9dd2b830f09a9c1a93dfeb26b2812c9feba83"
+    },
+    "assets/items/snowflake-rug.webp": {
+      "size": 24504,
+      "sha256": "645e555fd580ce0bf36ebfafd1d2b9c72a0d4e2596e60357f55583a7626724e5"
+    },
     "assets/items/string-lights.webp": {
       "size": 26042,
       "sha256": "2d8215334e8bf387d20516624c92a03735a9e2e8e0d5326bc1cc1b9bd69045bf"
+    },
+    "assets/items/tall-bookshelf.r90.webp": {
+      "size": 13446,
+      "sha256": "93061b0da4789dfdea3b803fea3e4256f29cf697c88526c89ee8dbe2665a27e4"
+    },
+    "assets/items/tall-bookshelf.webp": {
+      "size": 14388,
+      "sha256": "c34fdf0f25b6955dafcaccf624d28f944e8b378b6a44767f863d377e6fe6e2fa"
+    },
+    "assets/items/terracotta-tile-floor.webp": {
+      "size": 105712,
+      "sha256": "fb5c52fb7b663f7404fb6d8ae245e7a98a4961dd9003c23045af9b600262cd2d"
+    },
+    "assets/items/tiled-courtyard-fountain.webp": {
+      "size": 112016,
+      "sha256": "4db33ba7186516cc842aae1f817fa836f25fb7c6243e8d5b4a0083bac24d54d0"
     },
     "assets/items/timber-plank-wallpaper.webp": {
       "size": 100982,
@@ -553,6 +693,14 @@
       "size": 100686,
       "sha256": "e83a5f696e78762072e7a4bd042d0749d7b2541e8b3cabbe4cdc1f7533b87f58"
     },
+    "assets/town/decor/town-bench-curved.webp": {
+      "size": 27890,
+      "sha256": "49ef896add3c33c2eadc6e700383465b005239f3717bd53eda5bc2bec9759b2b"
+    },
+    "assets/town/decor/town-bench-stone.webp": {
+      "size": 11078,
+      "sha256": "f4f8e5a2470e13f9b09732077d0dea9e2947e497635725290d44400af546fc27"
+    },
     "assets/town/decor/town-bench.webp": {
       "size": 51092,
       "sha256": "52a8bd437d530e989011754350b5b1dc3a56f29b5e4a1ce9b4a40ba1b6c595bc"
@@ -573,9 +721,21 @@
       "size": 82514,
       "sha256": "700622381cb271a073b3968815db67e1ef48f9b161ccaad059c8ec40e0d0a6b0"
     },
+    "assets/town/decor/town-flower-tulips.webp": {
+      "size": 26326,
+      "sha256": "4558a92bf89e120a3fe7482c01c671d2a100fcbdc20c835a029c521880198afc"
+    },
     "assets/town/decor/town-friend-signpost.webp": {
       "size": 46576,
       "sha256": "49a32ce14710aee545eea232dba4080d104caa5ad5ce1010f1b912ba35a9efd7"
+    },
+    "assets/town/decor/town-lamp-double.webp": {
+      "size": 16694,
+      "sha256": "f6f23ce8ef880831e32942f95a47d7c99e284d06134727d740f9dadb45f18273"
+    },
+    "assets/town/decor/town-lamp-lantern.webp": {
+      "size": 14354,
+      "sha256": "89637acdde5912689cbc664d3d0da6a3626a18b1cc5afa23ecb8d6ad969fc897"
     },
     "assets/town/decor/town-lamp-post.webp": {
       "size": 30244,
@@ -584,6 +744,10 @@
     "assets/town/decor/town-plaza.webp": {
       "size": 70746,
       "sha256": "3ada6c7407a2287465adf05d024a1f3924db612af6f11e46486a7a9acf764272"
+    },
+    "assets/town/decor/town-tree-blossom.webp": {
+      "size": 24410,
+      "sha256": "130f156c2dab95fc7b355979953184467e9db7ab1ce52bd2c88cbbc0fdad98a2"
     },
     "assets/town/decor/town-tree-pine.webp": {
       "size": 41572,
