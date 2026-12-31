@@ -418,8 +418,8 @@
       "sha256": "691b931fc671b022f22f9c038c05a4d75aa1670a535fed559da27a3edd2739fc"
     },
     "assets/items/driftwood-hammock.webp": {
-      "size": 19940,
-      "sha256": "8b35e7c141d06e07044f2cd968d1b7e1c11a3361e6f62862220e904dfbf6b31c"
+      "size": 29214,
+      "sha256": "bfa1aa0e2f429d48b272521261e3d21a28d73761018b9bbb4cfdcb70fefff7e4"
     },
     "assets/items/floor-cushion.webp": {
       "size": 10034,
@@ -438,8 +438,8 @@
       "sha256": "036b9d4395a41d916d576512d6777105894938534c75c736fc80525adcac82ed"
     },
     "assets/items/grape-arbor-archway.webp": {
-      "size": 18814,
-      "sha256": "d515d50ab6807757e890b6ee9136e2fb67c9f15d35b6c9391a49e299d9ee77e8"
+      "size": 27398,
+      "sha256": "992165a64b19d957c515b5696de205e627926d1e8693be29a1a8fc330980f266"
     },
     "assets/items/grape-stomp-tub.webp": {
       "size": 7604,
@@ -450,8 +450,8 @@
       "sha256": "638830cc19662f425b96d4b119e7204482a361deedbd283886a4e4f5db64d472"
     },
     "assets/items/herb-pot-shelf.webp": {
-      "size": 21922,
-      "sha256": "0966f86911393948297375e7fdea2b236b147850442eae711bb02c0aab6c0b32"
+      "size": 33598,
+      "sha256": "02989635af85cb9d5c92ed7b2a4f4ed717bbfd5fa55a2957f064ec3bee1b660f"
     },
     "assets/items/hop-vine-trellis.r90.webp": {
       "size": 33238,
@@ -498,8 +498,8 @@
       "sha256": "01a4b530e450a1599b8555726aedd83a5f9199c7695cee580596f468d40e9666"
     },
     "assets/items/potting-bench.webp": {
-      "size": 24242,
-      "sha256": "1d8b671909e6629dae3c612b251989435b5133b22df3c9fdebf63c31ef72aa44"
+      "size": 35482,
+      "sha256": "d30b0ffc2764c26002e5e183b9d11a54bf382d5ee74acc876a922b45f7dee85a"
     },
     "assets/items/pretzel-basket.r90.webp": {
       "size": 12404,
@@ -526,12 +526,12 @@
       "sha256": "1d014da2c37291d5ec8088819eb4f2b98d16232b90dad38d0d442ddc1bb51bfa"
     },
     "assets/items/snowflake-rug.r90.webp": {
-      "size": 37042,
-      "sha256": "213c53a985752f49796c6b9ccea9dd2b830f09a9c1a93dfeb26b2812c9feba83"
+      "size": 35910,
+      "sha256": "aabbf19f929d53d555d82ee679d52eca2c4a2b047c7cf5ddb9004df5156f93ed"
     },
     "assets/items/snowflake-rug.webp": {
-      "size": 24504,
-      "sha256": "645e555fd580ce0bf36ebfafd1d2b9c72a0d4e2596e60357f55583a7626724e5"
+      "size": 30686,
+      "sha256": "9acdd412ed8c67f9ec338d7ad6b81ea67b6bbc32941c9dac3357226e4cf008c0"
     },
     "assets/items/string-lights.webp": {
       "size": 26042,
@@ -577,6 +577,38 @@
       "size": 45822,
       "sha256": "f70d2f931a72277dc8dc6f5742e420b6c134abf54cb14e6ebbf8b2b5ef1fd487"
     },
+    "assets/pets/beer/props/barrel-roll.webp": {
+      "size": 58518,
+      "sha256": "26aadff5bb7336d75ade99384200d93ef294ddd8d4ee6742477547bd986be7f6"
+    },
+    "assets/pets/beer/props/cozy-burrito.webp": {
+      "size": 57586,
+      "sha256": "171c3d271b6dec09747eb46d003c2c0088e1cb7472b809aacb665fd3b90e324f"
+    },
+    "assets/pets/beer/props/grand-garden-bow.webp": {
+      "size": 21308,
+      "sha256": "209210cd9d7dfbeecc56326b9b5537bf6c30155c15c9563b5927936e649232ac"
+    },
+    "assets/pets/beer/props/lantern-juggle.webp": {
+      "size": 64380,
+      "sha256": "014178cebf83698ae38e893b9571f3fcfa12025c96061bf5210141bcb52a1ff6"
+    },
+    "assets/pets/beer/props/lederhosen-stomp.webp": {
+      "size": 27762,
+      "sha256": "3174332c7531a9e0deba80d8a15a5b5f7acf944ef78b8bff0360d17f30831e6f"
+    },
+    "assets/pets/beer/props/orange-juggle.webp": {
+      "size": 57804,
+      "sha256": "fb01c0035044cb447470faffeaea4f3148f918f853aababc400e7d0173feaae9"
+    },
+    "assets/pets/beer/props/picnic-wave.webp": {
+      "size": 47290,
+      "sha256": "85ddb610a68e4852f018d98b480c3532eb0bd2384f415b3d44a0ccbdd753aa53"
+    },
+    "assets/pets/beer/props/waffle-flip.webp": {
+      "size": 26778,
+      "sha256": "5d076a95f70dce025f21d4b46ce9713ecb575472d92be2b5547f18533ce416e3"
+    },
     "assets/pets/beer/rive/barrel.webp": {
       "size": 104904,
       "sha256": "32d219c253fd115d09bc877e13494964901380af3083ea094cdc86132149fbd8"
@@ -613,6 +645,38 @@
       "size": 56072,
       "sha256": "4a696bd2701069d5f6e7efe7393fb9cb453b780e4630f9e3325a1bb1219654e2"
     },
+    "assets/pets/gin/props/berry-bounce.webp": {
+      "size": 19768,
+      "sha256": "5888e76d5ce0dd120de4fc1e2e389936df6bc93aa875537be47d941bd8be91ab"
+    },
+    "assets/pets/gin/props/bloom-burst.webp": {
+      "size": 33214,
+      "sha256": "f8a4a5077a625e3fa14db730abccba02921060181a87e21966254f3c9835f148"
+    },
+    "assets/pets/gin/props/cucumber-spa.webp": {
+      "size": 18992,
+      "sha256": "213bbfe2265cb0f2ef15c4c5182f46e0abf41c8b840fb7154f260bf0baa1970c"
+    },
+    "assets/pets/gin/props/grand-garden-party.webp": {
+      "size": 25620,
+      "sha256": "862016f49c228db32bd738a8168b7478b88e1b9786a8d1b155138e5c78333a74"
+    },
+    "assets/pets/gin/props/royal-wave.webp": {
+      "size": 15734,
+      "sha256": "5281f6f81ab5885f49bc9762c12837f91e28c03f86e98b4f131904b083c01477"
+    },
+    "assets/pets/gin/props/teacup-balance.webp": {
+      "size": 26516,
+      "sha256": "08d07819bc9b5d17a7e188f693db830e7233cb6dfbf56a1a7296b68d17a0ea6f"
+    },
+    "assets/pets/gin/props/topiary-trim.webp": {
+      "size": 36570,
+      "sha256": "de24f7653f50d32e37cd0f2b74139e8c1725a1673b270a2f7262008bc9c1ab34"
+    },
+    "assets/pets/gin/props/watering-can-twirl.webp": {
+      "size": 37690,
+      "sha256": "21ea3b614146b159f1f04b3e5cb1c2f667712e6ed39fb934516b8dec17f08da8"
+    },
     "assets/pets/rum/egg.webp": {
       "size": 35648,
       "sha256": "30f74af296fa54c681a7793372d063132a2ca00000432c09e968a5d56e571b1e"
@@ -620,6 +684,30 @@
     "assets/pets/rum/glass.webp": {
       "size": 57612,
       "sha256": "efe19bcf67e0176c9ee01050c866c81972714fd8302b4dc0fcac5a35724c3bd9"
+    },
+    "assets/pets/rum/props/cinnamon-swirl.webp": {
+      "size": 42806,
+      "sha256": "6511bdbf21c40d48ae2139cccd29660b583cb84ec0eae16e658d343560718d90"
+    },
+    "assets/pets/rum/props/coqui-chirp.webp": {
+      "size": 35980,
+      "sha256": "5e399c457db1d12cb9c8376c8c5f9583b68ebb59e2d459ac5ddbfd77fa070f54"
+    },
+    "assets/pets/rum/props/grand-chorus.webp": {
+      "size": 25938,
+      "sha256": "f7b7deebef2af5cc66c5391c13f48d9c4bb142a061406c5a43e0d5828b782eb4"
+    },
+    "assets/pets/rum/props/palm-climb.webp": {
+      "size": 29620,
+      "sha256": "b5d564490ba31e064722b8b7f2b29c968581497b627c1269c512be76701edd06"
+    },
+    "assets/pets/rum/props/rainbow-loop.webp": {
+      "size": 65204,
+      "sha256": "c63149c9a09bdd6d13d6b289771f1790c0ae2c962c9f6eadbe0f3274b4732bfa"
+    },
+    "assets/pets/rum/props/star-whistle.webp": {
+      "size": 24272,
+      "sha256": "a3ecff4d1ce2c67ec35bff9f0a2507831fd09c1b920734678b9925ddfbd3a0e6"
     },
     "assets/pets/tequila/egg.webp": {
       "size": 28934,
@@ -629,6 +717,38 @@
       "size": 29572,
       "sha256": "4cf4ef324860ff2de3f3a01b4a1af8ae059669a65b7fa774384596ec76fbd21b"
     },
+    "assets/pets/tequila/props/agave-peek.webp": {
+      "size": 36610,
+      "sha256": "c31d9ed4990480cf8b145e688ed0735448be0c83a6334a40dd6274d38eddc960"
+    },
+    "assets/pets/tequila/props/bubble-ring.webp": {
+      "size": 40742,
+      "sha256": "fa4fa2feb2efd201ad4d7d1a357221e6e5a1da96c72e07f305cfa9fe0b11229e"
+    },
+    "assets/pets/tequila/props/fountain-fanfare.webp": {
+      "size": 48146,
+      "sha256": "22591696aa0f3291fb2c99a8545d5b894fac0badeed7b3fef9378a08d6a2ec4c"
+    },
+    "assets/pets/tequila/props/fountain-splash.webp": {
+      "size": 41172,
+      "sha256": "62e1dbf1d4031b07837ff6d2d3d3d0560408b6d9741d0ca2248c66e6c074f022"
+    },
+    "assets/pets/tequila/props/golden-wiggle.webp": {
+      "size": 33250,
+      "sha256": "2e013e400372d21891cc71daca2af85a33fb3530105f0cb32f005a27f9521d3a"
+    },
+    "assets/pets/tequila/props/grand-sun-dance.webp": {
+      "size": 31326,
+      "sha256": "2f73b02f4b3b400a18ded3a842c60c319d50fa60fb37a7e44880acb80045b0f1"
+    },
+    "assets/pets/tequila/props/moon-float.webp": {
+      "size": 19190,
+      "sha256": "81eeeb82a5c54614135115b6f6956daa044b29c19ca1a192727756888ddda0a9"
+    },
+    "assets/pets/tequila/props/sunbeam-spin.webp": {
+      "size": 31750,
+      "sha256": "bc51442cbb5434f482bfce6658a33f002f224162c5cd15252e5826f99b6a4c89"
+    },
     "assets/pets/vodka/egg.webp": {
       "size": 34338,
       "sha256": "a298fce8731080fb58c40b5e9293f4504a360894270e490bb987459ba7cd262f"
@@ -636,6 +756,46 @@
     "assets/pets/vodka/glass.webp": {
       "size": 32974,
       "sha256": "7f08d42dc23c0dac2005d1b0a6a7e8b538d5fed1b29295d06fc6569fbf3e1394"
+    },
+    "assets/pets/vodka/props/aurora-leap.webp": {
+      "size": 22424,
+      "sha256": "6a6da13612ff7ac6a73cc7e4a92a1bd8fbe5d29cee9e67a9a0030fc64fe240a9"
+    },
+    "assets/pets/vodka/props/figure-eight.webp": {
+      "size": 71064,
+      "sha256": "fc9b4d00fc3aa85f309f0c5faf31570969099e6e51ef7f299378dad62b72a397"
+    },
+    "assets/pets/vodka/props/flower-crown-skip.webp": {
+      "size": 38832,
+      "sha256": "6a3c6cdfb9039fd871f682850ba9b823c86e15fe6044a347262ac0e5fc8b858c"
+    },
+    "assets/pets/vodka/props/grand-ice-show.webp": {
+      "size": 29060,
+      "sha256": "3a4452be26c1cc18c63683cc84aab0e8d33c8feceabe3d633797df59a82a6aa6"
+    },
+    "assets/pets/vodka/props/icicle-xylophone.webp": {
+      "size": 27812,
+      "sha256": "f9ddacd46b82bbdab3dcba7c1fb2f196f5da5788c3108de989f4be4bbf1b353c"
+    },
+    "assets/pets/vodka/props/paper-snowflake.webp": {
+      "size": 52442,
+      "sha256": "5865e379d11f496cc43da28a9ca265a1e08ce38a84afae02ad2f498600377b86"
+    },
+    "assets/pets/vodka/props/rainbow-hop.webp": {
+      "size": 19602,
+      "sha256": "28801c3f0a8e89258cf2e7f9d83b4b56098230bf5908b4392a151913ac964dd4"
+    },
+    "assets/pets/vodka/props/snow-angel.webp": {
+      "size": 12154,
+      "sha256": "476d3bfa3a7af1e139ac8a412e0cce0480d3f1a16edd2f671969812df546c706"
+    },
+    "assets/pets/vodka/props/snowball-toss.webp": {
+      "size": 19464,
+      "sha256": "7c170d5c947ab4700c06086e8419b1245d73e69bc967aa65a6c467645afebd1a"
+    },
+    "assets/pets/vodka/props/yarn-lasso.webp": {
+      "size": 20134,
+      "sha256": "35b45bb01486e2edd3e6a913ff50b1e7a41f2b0f5005afa329c0a623e969d115"
     },
     "assets/pets/whiskey/egg.webp": {
       "size": 39142,
@@ -645,6 +805,46 @@
       "size": 53232,
       "sha256": "0f431c921a69c27a9ba46cd07144718f301583c1bf35fce5929aba87f5106a4d"
     },
+    "assets/pets/whiskey/props/fiddle-tune.webp": {
+      "size": 26756,
+      "sha256": "8ac5c7b71bbaf0cc5931e4f6a8dd6316bf4f8b4b770c6df7c9619802292a1ab2"
+    },
+    "assets/pets/whiskey/props/grand-story-hour.webp": {
+      "size": 35356,
+      "sha256": "9c40f6ad5e0c23c52f39c074660fc592636bf6cd14a82216e3c5ea58fd33a0f2"
+    },
+    "assets/pets/whiskey/props/midnight-lantern.webp": {
+      "size": 36620,
+      "sha256": "a7ac2650a07a6771338be2b87ce56e53e92a6a7a406c0abd35c1457e77fac698"
+    },
+    "assets/pets/whiskey/props/misty-moor-hoot.webp": {
+      "size": 13566,
+      "sha256": "f83b8769b15bd7364f7cb55642b2e886d152f88c27254fc2d3bb0ae1e39d9893"
+    },
+    "assets/pets/whiskey/props/origami-fold.webp": {
+      "size": 23300,
+      "sha256": "cf88588781b3dfb118e1617cfc929276d0af2d3a31c0486bcaebc227c4fdaa4a"
+    },
+    "assets/pets/whiskey/props/page-turn-hoot.webp": {
+      "size": 25910,
+      "sha256": "c9f9303dbdb59faf803fac2a6e9f3c8bb9c88e08a6c535fce71b43011e8b8ad7"
+    },
+    "assets/pets/whiskey/props/porch-banjo.webp": {
+      "size": 26728,
+      "sha256": "2f7211ec2d819feb68f2bca8307ec5ff8dacf1ab8bf2bc11885b4ab6f2f8646c"
+    },
+    "assets/pets/whiskey/props/quill-flourish.webp": {
+      "size": 15836,
+      "sha256": "e18a5d6bd86940da9410bb2ceab384c5b8332783b562cc0db35d2111e200b0b0"
+    },
+    "assets/pets/whiskey/props/spectacle-adjust.webp": {
+      "size": 39060,
+      "sha256": "96f37fcb0218f96f0bf7f3f4cf61c9cb955dcbbf7b1abb2cfb00ed02643fb2a2"
+    },
+    "assets/pets/whiskey/props/starlight-glide.webp": {
+      "size": 33670,
+      "sha256": "1d7351b771bb5e0f97d64ad178b518df463b37446429fd15bf4ec554f8eb5659"
+    },
     "assets/pets/wine/egg.webp": {
       "size": 34942,
       "sha256": "64e6ff4a6a9cbbe7a4a02789daedfa7918a29360115a1ed15eb95cc0fbca3345"
@@ -653,9 +853,33 @@
       "size": 32688,
       "sha256": "644f4aa3dd689c3a9d5e6d66733dbed830dc84bed2421f3444eeefce7eeae42c"
     },
+    "assets/pets/wine/props/bubble-pop.webp": {
+      "size": 53532,
+      "sha256": "5daa217fdfe3ffae0a116b90442722ad2fdc8a2401ac29e4df24d0009fd767e0"
+    },
+    "assets/pets/wine/props/gondola-glide.webp": {
+      "size": 25776,
+      "sha256": "6e6a6753127f492dd36b82a83c7388fa1a68816a8e08468b1ec955f3ae30e541"
+    },
+    "assets/pets/wine/props/grand-curtain-call.webp": {
+      "size": 22208,
+      "sha256": "f6d04f4cb403c9aeb7a1d022d28dbff99c7e4db736d8e30538e750c1b2eae9f2"
+    },
     "assets/pets/wine/props/grape-stomp.webp": {
       "size": 58146,
       "sha256": "b7a396dee07edfe0165d37334f30f2eba312baf84b0fb4b5a6e2a8feb346d450"
+    },
+    "assets/pets/wine/props/moonlight-serenade.webp": {
+      "size": 22242,
+      "sha256": "a760ec6302e11e373eca2a9b6967cd3921318e08451d982fb626163b829d6d2c"
+    },
+    "assets/pets/wine/props/petal-twirl.webp": {
+      "size": 26072,
+      "sha256": "dfaf3832e917ee8d16820968fe9883fd379871aca8c4154d8dc627fd04c8cb81"
+    },
+    "assets/pets/wine/props/vine-swing.webp": {
+      "size": 27436,
+      "sha256": "f075ab59fad42fa20fd96e32689892212c2d1e1f30f90e18c048ce3d7aa2a01a"
     },
     "assets/pets/wine/skins/s1-base.webp": {
       "size": 201572,
