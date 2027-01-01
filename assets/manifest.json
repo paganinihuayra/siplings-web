@@ -521,6 +521,462 @@
       "size": 10644,
       "sha256": "67f3486f8441298fb5202d9e7c94dbadf2eb59a81754a5d54b6b433a8009fec5"
     },
+    "assets/items/badge-beer-house-bronze.webp": {
+      "size": 12434,
+      "sha256": "9749b936f854f535e001633988e7342861fa5e6200f77770ecb5a6e706c3c848"
+    },
+    "assets/items/badge-beer-house-gold.webp": {
+      "size": 13174,
+      "sha256": "f6091b926b396ab538fc2bd9939c34bf0795b3b32a7afa353ddc44cb4e7d56df"
+    },
+    "assets/items/badge-beer-house-silver.webp": {
+      "size": 12628,
+      "sha256": "b644c784da74159a51c3c017af246a4c02659765e51184cfd4668b2547e0facd"
+    },
+    "assets/items/badge-beer-ipa-bronze.webp": {
+      "size": 12608,
+      "sha256": "83eebdbc29b623da4786224db9291c4b3ca7d9ef34fdf69e62b496d6d8d26283"
+    },
+    "assets/items/badge-beer-ipa-gold.webp": {
+      "size": 13348,
+      "sha256": "c6ebec850184c6e098fb294314024182114a209d6223b82445872b14bd900a8a"
+    },
+    "assets/items/badge-beer-ipa-silver.webp": {
+      "size": 12934,
+      "sha256": "b2be901454057da507ab61a7930d177b48a7f2cada344dcc54f4564b43bac3c0"
+    },
+    "assets/items/badge-beer-lager-bronze.webp": {
+      "size": 12460,
+      "sha256": "fcc7b02b6f50a8d9baf35fe60d6b467bd84fd67b70bfc71e6f4596e37d60c5c6"
+    },
+    "assets/items/badge-beer-lager-gold.webp": {
+      "size": 13206,
+      "sha256": "81e8e0d1c6a72f6918d18d080acb2fdba68d00fb37f592c9b414c947959b1b78"
+    },
+    "assets/items/badge-beer-lager-silver.webp": {
+      "size": 12704,
+      "sha256": "84c53af6d3896027b0ad97a81ed609612d986a6e2cd09fb2a74957fa24baa9fb"
+    },
+    "assets/items/badge-beer-sour-bronze.webp": {
+      "size": 12282,
+      "sha256": "2c198f312502ad6b5ea1e0df80fc64fab7194a4ef90d058d849f97fc4481f275"
+    },
+    "assets/items/badge-beer-sour-gold.webp": {
+      "size": 13102,
+      "sha256": "d653a63e64a40a9b5d7dd44fa5059515a2b9aa519d77def897ad7c8b3e821c6a"
+    },
+    "assets/items/badge-beer-sour-silver.webp": {
+      "size": 12300,
+      "sha256": "ea8d0096edbf77d2d4664094e4f08c350dd66c95e1c678e68444ea2acbbfebf7"
+    },
+    "assets/items/badge-beer-stout-bronze.webp": {
+      "size": 12178,
+      "sha256": "512926ae70546c11770bc6cb3fc5d2419939209c4697d78af937d0c300c68528"
+    },
+    "assets/items/badge-beer-stout-gold.webp": {
+      "size": 13002,
+      "sha256": "77f4f37c4a53144e62d6c1a6e18d05c68c40584b5088c3242bd0acab6f84d730"
+    },
+    "assets/items/badge-beer-stout-silver.webp": {
+      "size": 12006,
+      "sha256": "70c99799c7b8cd0cd3946a8f6b841ca73017976c1433bd105fd3dd29c832363b"
+    },
+    "assets/items/badge-beer-wheat-bronze.webp": {
+      "size": 12358,
+      "sha256": "70070e0c2159ac679302aadfb42de7ef457029c562dd0a1606fd50805f52c5ef"
+    },
+    "assets/items/badge-beer-wheat-gold.webp": {
+      "size": 13028,
+      "sha256": "f2d8e043fa76e5915357f7dc3c03c7e503e9ff0dea53f992845ce2ca26087da3"
+    },
+    "assets/items/badge-beer-wheat-silver.webp": {
+      "size": 12378,
+      "sha256": "51a6222a2b5f8805f99b3aa535b051aed226bd25a08436cedc0e59c3bce24e9a"
+    },
+    "assets/items/badge-gin-contemporary-bronze.webp": {
+      "size": 13094,
+      "sha256": "041720d17d58aee47503927b76c7c58ae31d7dee5e4d2973a90aa178921f5c58"
+    },
+    "assets/items/badge-gin-contemporary-gold.webp": {
+      "size": 13666,
+      "sha256": "d1f041a5809be5b9d37da1c173376b4e8370c8a660a468ff59d14f3b45508530"
+    },
+    "assets/items/badge-gin-contemporary-silver.webp": {
+      "size": 13162,
+      "sha256": "2e3767c11f3af83b2c013915f7f9f12c575bd50a4e5957963f96c4bdfe64bc4f"
+    },
+    "assets/items/badge-gin-flavored-bronze.webp": {
+      "size": 12550,
+      "sha256": "1501057d7cd89fbb7ea0bed3b8b6e1e3af36a2e9d7c0150e32affdd236caec46"
+    },
+    "assets/items/badge-gin-flavored-gold.webp": {
+      "size": 13352,
+      "sha256": "6ff2b3ebee513b0ff3b8882e23221576b8ea22786ebdc2a837cd2da9bf36ef44"
+    },
+    "assets/items/badge-gin-flavored-silver.webp": {
+      "size": 12590,
+      "sha256": "ee31e6a5d903d66ebc85124b60b345710d411307593a2c7b918763d5344c3fae"
+    },
+    "assets/items/badge-gin-house-bronze.webp": {
+      "size": 12872,
+      "sha256": "b372b2cbc69cf66280d9ec51f8a396b4edd5c72054fd911d8f5c7044ca204f4d"
+    },
+    "assets/items/badge-gin-house-gold.webp": {
+      "size": 13552,
+      "sha256": "4245d497048a1100840a6d54f07296f31da0ef6c224613648d797c91026d028d"
+    },
+    "assets/items/badge-gin-house-silver.webp": {
+      "size": 13008,
+      "sha256": "1e7b6c25d2f3bb2bc1a19cd449d44c199e0571b2bfdc839e3047da0f671f2ef2"
+    },
+    "assets/items/badge-gin-london-dry-bronze.webp": {
+      "size": 12906,
+      "sha256": "98c7e479548a765603e29297d97f674d8363dabb2905d39c78a9b812bcf3c839"
+    },
+    "assets/items/badge-gin-london-dry-gold.webp": {
+      "size": 13542,
+      "sha256": "b62fc215d91cc63372321fe81571af161ec52cb8f5d2b60805fdfede51c22749"
+    },
+    "assets/items/badge-gin-london-dry-silver.webp": {
+      "size": 12964,
+      "sha256": "27cbf6dc944f331bdf397beeaea2461ec7e2f82c8cdce9e05aa28190c36b7046"
+    },
+    "assets/items/badge-gin-old-tom-bronze.webp": {
+      "size": 13384,
+      "sha256": "1e7c5d8f33908270a775d5e5dc31df6c288af4a7bc6bd32e889c105dcb6fcc07"
+    },
+    "assets/items/badge-gin-old-tom-gold.webp": {
+      "size": 14036,
+      "sha256": "4ccc1af21c9f159e3c59b3f5d3bb97b6078b654eb38e447c631f45fba7003929"
+    },
+    "assets/items/badge-gin-old-tom-silver.webp": {
+      "size": 13648,
+      "sha256": "33b34bbf1d4fe0d9e0c57c57f49bfc5a0910dd12e5cc1c1670733f26f0c93099"
+    },
+    "assets/items/badge-rum-agricole-bronze.webp": {
+      "size": 12270,
+      "sha256": "f48ee806180d9fb30a707368d07d8b6f96f94b626e96d4bf481a2f85dedd95e5"
+    },
+    "assets/items/badge-rum-agricole-gold.webp": {
+      "size": 13068,
+      "sha256": "b1a8d0d36a34128e79a8193587bce3230e494ab67413f80a294617524c370d02"
+    },
+    "assets/items/badge-rum-agricole-silver.webp": {
+      "size": 12258,
+      "sha256": "38538e72390a55d75d9c019d71aa683e3f911c31494672c0d44cb5d2a39ebfdb"
+    },
+    "assets/items/badge-rum-dark-bronze.webp": {
+      "size": 12060,
+      "sha256": "70a7049533fc3cba053efa85021c85cb9c7107139de67ccbfd6994cf0a82e643"
+    },
+    "assets/items/badge-rum-dark-gold.webp": {
+      "size": 12774,
+      "sha256": "e321f97cf67a34fa63944dc06408679beeca67dd434a1f1ba3c987e275b4e449"
+    },
+    "assets/items/badge-rum-dark-silver.webp": {
+      "size": 12124,
+      "sha256": "d2aa3392dc9bda1ef71be093793e1c384bb70680be09d8dab43ef93165400c7c"
+    },
+    "assets/items/badge-rum-gold-bronze.webp": {
+      "size": 12138,
+      "sha256": "6e1ed28c4ec2e1d069ffe87e456642978340c22236efc4532f7e10d9e7cdd04f"
+    },
+    "assets/items/badge-rum-gold-gold.webp": {
+      "size": 12990,
+      "sha256": "4ee34a50a5d07c9d47ec48b2a4bdf152a63e688029ad782706b50359c5fe0e40"
+    },
+    "assets/items/badge-rum-gold-silver.webp": {
+      "size": 12312,
+      "sha256": "9e5df62e13f12c26b9cf1f6ddfb918241a304fd2fd34d573a490a2393dd66243"
+    },
+    "assets/items/badge-rum-house-bronze.webp": {
+      "size": 12252,
+      "sha256": "2ff915a81012531ecad2001ca0fb719353df820e21199cf1bfea9c87e22a5307"
+    },
+    "assets/items/badge-rum-house-gold.webp": {
+      "size": 13076,
+      "sha256": "491a281b361f4f77daf25a6d01b3ee7bb91d78ce56145bd9539211362b0cf65e"
+    },
+    "assets/items/badge-rum-house-silver.webp": {
+      "size": 12384,
+      "sha256": "bfa3287adece31ee498cfd9ebda76951890d87b200756b7f3991bd0dd54ecec3"
+    },
+    "assets/items/badge-rum-spiced-bronze.webp": {
+      "size": 12146,
+      "sha256": "e198bce4f2f9afa17b2610810d073a2b548bd78d6cffbdabb3f1a7fed4d37b77"
+    },
+    "assets/items/badge-rum-spiced-gold.webp": {
+      "size": 13020,
+      "sha256": "06e3f88b003dbd4738c9f3621c5ffecf3832adcca18c23a51ce85f67883a9c16"
+    },
+    "assets/items/badge-rum-spiced-silver.webp": {
+      "size": 12308,
+      "sha256": "6f0f907b06d3e38f5abf388b3cd3accec84c9862f7c4c6c651502813d1a28a57"
+    },
+    "assets/items/badge-rum-white-bronze.webp": {
+      "size": 11752,
+      "sha256": "685d497a8323d6b901aca1b87398035767d3d284efa97cb1dbf9e9aa7b01fab8"
+    },
+    "assets/items/badge-rum-white-gold.webp": {
+      "size": 12748,
+      "sha256": "07fb1a806b50a806c27493a74d1e2e7da11203a15dc6fb2341f35641cd3d2b5b"
+    },
+    "assets/items/badge-rum-white-silver.webp": {
+      "size": 11980,
+      "sha256": "4defd33c1932571fc4f12d477b478c3827546479d00a47bc1ae364cd3df00ac5"
+    },
+    "assets/items/badge-tequila-anejo-bronze.webp": {
+      "size": 12266,
+      "sha256": "65fb221e13935c953c350e55360f6352a064e41bb4ca4dc565be80bce5f1e6e2"
+    },
+    "assets/items/badge-tequila-anejo-gold.webp": {
+      "size": 13106,
+      "sha256": "7c624506e2bcf006b893fdf3f356ab55bec00c427103ed7cceb0cd24a5964877"
+    },
+    "assets/items/badge-tequila-anejo-silver.webp": {
+      "size": 12444,
+      "sha256": "7dea9e347b782483764fcd708daa60c9149d5750339b5a9d9fa9ca30bddfaf35"
+    },
+    "assets/items/badge-tequila-blanco-bronze.webp": {
+      "size": 11912,
+      "sha256": "a8ec90b855d305fc413a459a5a13a5ac21765297c15ffd22f06c4793dd6254ba"
+    },
+    "assets/items/badge-tequila-blanco-gold.webp": {
+      "size": 12796,
+      "sha256": "fbc3a68b37475ede6e633a592323c4c096f4ebffacc26f5161cf61b14a0f4eac"
+    },
+    "assets/items/badge-tequila-blanco-silver.webp": {
+      "size": 12130,
+      "sha256": "1d417cc79d510aab6c75d94ce13bf3cf1a8f05c8099b859a02a6eaba9a1575f8"
+    },
+    "assets/items/badge-tequila-house-bronze.webp": {
+      "size": 12266,
+      "sha256": "f9c7a1e87f53d7c95026c0b1230a91931850cf5044883c9cb5264e2bd6874869"
+    },
+    "assets/items/badge-tequila-house-gold.webp": {
+      "size": 12986,
+      "sha256": "b0796cc674381c01a137020db904364ef59c6168aab208d23004880d54de6d78"
+    },
+    "assets/items/badge-tequila-house-silver.webp": {
+      "size": 12310,
+      "sha256": "d68b597a2e89802ddad3eb8cb9082f12cfdf06e41d911d15de0354478c93ac11"
+    },
+    "assets/items/badge-tequila-mezcal-bronze.webp": {
+      "size": 12056,
+      "sha256": "28f084f534f201168850a07e8d73a7ca80aa3a2d1cbf9f82188069d5ec74da25"
+    },
+    "assets/items/badge-tequila-mezcal-gold.webp": {
+      "size": 12888,
+      "sha256": "81f49d549c03770d0bb6c3b5782eb8a31c59021cc8fd8066bcf8efd0aee3265e"
+    },
+    "assets/items/badge-tequila-mezcal-silver.webp": {
+      "size": 12116,
+      "sha256": "59030844f0782d6bd96f64dc730e06014614d4b7793fde190e97d8d1878f8a18"
+    },
+    "assets/items/badge-tequila-reposado-bronze.webp": {
+      "size": 12030,
+      "sha256": "757e314f4be10b45ebe1244d1cf780ad9f54a54f508c1d2485660387109e0ebd"
+    },
+    "assets/items/badge-tequila-reposado-gold.webp": {
+      "size": 12966,
+      "sha256": "ad0374849dd5d5316fd3f07126286db07da29dc78319e15596d027da857c917c"
+    },
+    "assets/items/badge-tequila-reposado-silver.webp": {
+      "size": 12116,
+      "sha256": "5f274c7c21082fa4dccc783c8bd45bce6e1c83f2ee483287d73607b584d6ed73"
+    },
+    "assets/items/badge-vodka-flavored-bronze.webp": {
+      "size": 11570,
+      "sha256": "24d3e6f88bf9113448b190cfb9568a6b9491fcb1fbe04650d0c6af4f96f2d0c3"
+    },
+    "assets/items/badge-vodka-flavored-gold.webp": {
+      "size": 12508,
+      "sha256": "9b1594e54be0a7b2c7325c57847f994b3cc87d4e7d8446dac74606bfb9875ff1"
+    },
+    "assets/items/badge-vodka-flavored-silver.webp": {
+      "size": 11628,
+      "sha256": "4a915acfa1055b298fbc20eea0470cf5fea3ea2811c7adce73c60037f362ce2d"
+    },
+    "assets/items/badge-vodka-grain-bronze.webp": {
+      "size": 11648,
+      "sha256": "f7d2e2c31b082582f379ba153502b1607211dd2c91f774e3d21bebb3e631413c"
+    },
+    "assets/items/badge-vodka-grain-gold.webp": {
+      "size": 12588,
+      "sha256": "6d90b75b2d3c29b2a21588f44f748ebe576ab3f69b354b25664bf7670b0a22cf"
+    },
+    "assets/items/badge-vodka-grain-silver.webp": {
+      "size": 11866,
+      "sha256": "b428fa931f9cade3b1846b958cf0d4c47b4e36758c39ae54917159cc28bbee3d"
+    },
+    "assets/items/badge-vodka-house-bronze.webp": {
+      "size": 11650,
+      "sha256": "91eec9ceb1bfb6d87c9dd2a7aa604df04668d947ea5ad8dadaec181884163179"
+    },
+    "assets/items/badge-vodka-house-gold.webp": {
+      "size": 12606,
+      "sha256": "f965baaa06d5961a7f6231804f40d7fe2437a743db67c5e8d458cb3c57f8755e"
+    },
+    "assets/items/badge-vodka-house-silver.webp": {
+      "size": 11702,
+      "sha256": "0ea9ac60de5abfef085950e3f3a383dd4b4dad5fbd591832946f2c62f38d734c"
+    },
+    "assets/items/badge-vodka-potato-bronze.webp": {
+      "size": 11620,
+      "sha256": "60e833059e24da7543c2eea90c5fa9d84856a299b90499a710e95eff11083f90"
+    },
+    "assets/items/badge-vodka-potato-gold.webp": {
+      "size": 12598,
+      "sha256": "0d63af5a96b17c8c94ae896e9e0ac770be1f0a4ba87f512b3facb466720261e8"
+    },
+    "assets/items/badge-vodka-potato-silver.webp": {
+      "size": 11700,
+      "sha256": "4eb394cba60338a220133f79528d1bd680661b4dfeed7f7460087b6188156c34"
+    },
+    "assets/items/badge-whiskey-bourbon-bronze.webp": {
+      "size": 12916,
+      "sha256": "619c3e4ce094a4cdad2e07832078cdefca03084299386be0cd82baef2006da7f"
+    },
+    "assets/items/badge-whiskey-bourbon-gold.webp": {
+      "size": 13432,
+      "sha256": "dfdc9a6e668a3752d1d4ae78bae421c5f4040df85c3d48d276a183be0d03e3fc"
+    },
+    "assets/items/badge-whiskey-bourbon-silver.webp": {
+      "size": 12942,
+      "sha256": "a35ccc813e7f80914117d64aa22d9f269fcec682ded5c1a21563a918e8749897"
+    },
+    "assets/items/badge-whiskey-house-bronze.webp": {
+      "size": 11994,
+      "sha256": "e4a1e478e2e2e526207124c79cb0dff280b72995079aafa43b8ddca0ca7183b4"
+    },
+    "assets/items/badge-whiskey-house-gold.webp": {
+      "size": 12960,
+      "sha256": "c83cbf208c17a377b13566ec51adc78f7389f58b45e3b45b831ec8275933de3d"
+    },
+    "assets/items/badge-whiskey-house-silver.webp": {
+      "size": 12168,
+      "sha256": "bb294a322a64647e50504ee3737fb9e67766a83b1b3c27db0d43c7264cc2cdb9"
+    },
+    "assets/items/badge-whiskey-irish-bronze.webp": {
+      "size": 12520,
+      "sha256": "b27ac8b87aa1526870182c62efff535c0819dc006c3cedb6bcec86597ad27d9a"
+    },
+    "assets/items/badge-whiskey-irish-gold.webp": {
+      "size": 13344,
+      "sha256": "cdf8b8f31e876d94d75548a94a3bbbd792b83b2d24bdf19a8d0f6692ad7e7308"
+    },
+    "assets/items/badge-whiskey-irish-silver.webp": {
+      "size": 12582,
+      "sha256": "b3d8beae8274c4e9c94fe33c10014dc88681af12e97b6f6752e28f788c7de725"
+    },
+    "assets/items/badge-whiskey-japanese-bronze.webp": {
+      "size": 12798,
+      "sha256": "45bd0bb486a2fc7ed9a3e05a2c394bd4013f006a6de5c857adf13db4c65d78eb"
+    },
+    "assets/items/badge-whiskey-japanese-gold.webp": {
+      "size": 13442,
+      "sha256": "16d8966873863bf257e80b9641f73ebf9d5d2df02cfffa7c01715249ffccb0e7"
+    },
+    "assets/items/badge-whiskey-japanese-silver.webp": {
+      "size": 12906,
+      "sha256": "89ec7a9aa35772a8f882b7f9c86705fb9efc98c8273493675bb960ba2550b013"
+    },
+    "assets/items/badge-whiskey-rye-bronze.webp": {
+      "size": 12858,
+      "sha256": "4a29eb38a1d456b5dc0460cacddd6269446a6ad14c26e0383a69eaeb448d7187"
+    },
+    "assets/items/badge-whiskey-rye-gold.webp": {
+      "size": 13510,
+      "sha256": "5602c77658fd642f00d711e2e5ac8ed3407b477041094e6f23cadea47a683ba4"
+    },
+    "assets/items/badge-whiskey-rye-silver.webp": {
+      "size": 12886,
+      "sha256": "8ba4c4a6ce89328351bb666bef5db68fd770413ab483ecb0bde6738f237f9af4"
+    },
+    "assets/items/badge-whiskey-scotch-bronze.webp": {
+      "size": 12806,
+      "sha256": "80d32f6100dee946b89df824582763b28b2421d585de02273c022f0dc5d5a9ca"
+    },
+    "assets/items/badge-whiskey-scotch-gold.webp": {
+      "size": 13474,
+      "sha256": "76f142ba49c51211b579f7a17a0db39f599ffed36a8df553170be5d425b60db5"
+    },
+    "assets/items/badge-whiskey-scotch-silver.webp": {
+      "size": 12820,
+      "sha256": "a69e912374c1f1be7c285b26d9ccf84605604339f24fa604023f2c3947459ace"
+    },
+    "assets/items/badge-wine-dessert-bronze.webp": {
+      "size": 12674,
+      "sha256": "b90f8cf62deade9907b8f1f10a9df3ff6359e9cd1485da6b5dadc33989fcf6d6"
+    },
+    "assets/items/badge-wine-dessert-gold.webp": {
+      "size": 13366,
+      "sha256": "20a827f1de203eb80635e0315ab09dd51a4a319e303f620504557291ee4efb1b"
+    },
+    "assets/items/badge-wine-dessert-silver.webp": {
+      "size": 12824,
+      "sha256": "4223fa13aa2620a4c51a95f4cc19cedd64ac29fbdeb58303724b418997f8b216"
+    },
+    "assets/items/badge-wine-house-bronze.webp": {
+      "size": 12696,
+      "sha256": "494c66889625364c5e76e065a7f39467aa26e82be8fe81079ce65a065420deb3"
+    },
+    "assets/items/badge-wine-house-gold.webp": {
+      "size": 13474,
+      "sha256": "be8cbdf137e948461b0066ec12d7bc2334d4666a624b3b1e2b122f7739314eb9"
+    },
+    "assets/items/badge-wine-house-silver.webp": {
+      "size": 12874,
+      "sha256": "2ef50000b313457659025f3c455445b31903381c35fd740aade0d9dc24bf3fcb"
+    },
+    "assets/items/badge-wine-red-bronze.webp": {
+      "size": 12304,
+      "sha256": "892fff451607e4c6fa4e2aecf755512329b23072d1519bf3b97ea29a81bab557"
+    },
+    "assets/items/badge-wine-red-gold.webp": {
+      "size": 13086,
+      "sha256": "96e70a96ebb98ca31972035ea8ebab5cd38ed302f02738ed8d758881cdb8850d"
+    },
+    "assets/items/badge-wine-red-silver.webp": {
+      "size": 12460,
+      "sha256": "83186f382a05d470d08fd0b719a76aacb8497142c5672878a41df2a09656b7f4"
+    },
+    "assets/items/badge-wine-rose-bronze.webp": {
+      "size": 12450,
+      "sha256": "4081b0cc4c31c7a91fa0258e88ec2e1de12c0bcc97df3385a02da32bac0bc252"
+    },
+    "assets/items/badge-wine-rose-gold.webp": {
+      "size": 13202,
+      "sha256": "017ecfa2d7fd2fa66f76e6b4eacb3c053789f4e93146f171ff7689fc1946fd06"
+    },
+    "assets/items/badge-wine-rose-silver.webp": {
+      "size": 12522,
+      "sha256": "fdb8c4ed28bf97a1122794633230ba2482c91ac99d8c251ac31dda206649cf21"
+    },
+    "assets/items/badge-wine-sparkling-bronze.webp": {
+      "size": 12314,
+      "sha256": "3c684c36f5fe8cf0cfc8d3b77424b49d16f8fe0bab6e96d1149fcd44482e74e2"
+    },
+    "assets/items/badge-wine-sparkling-gold.webp": {
+      "size": 12998,
+      "sha256": "82a2db3fc8dc749e329ec4cd6669731372478793a51abed878ab6572a4e1f79a"
+    },
+    "assets/items/badge-wine-sparkling-silver.webp": {
+      "size": 12392,
+      "sha256": "e054f3ea47855fb4b3866578f0d9ee036841d67f20d0ab72bbef2bf2707b1d52"
+    },
+    "assets/items/badge-wine-white-bronze.webp": {
+      "size": 12482,
+      "sha256": "f37ff4fb0cfdac3ca86aed9e6700ff69e5e4030891b5a7cfabe4a2016b7add45"
+    },
+    "assets/items/badge-wine-white-gold.webp": {
+      "size": 13200,
+      "sha256": "4e80dd15b331d7bbe2c4d046475b41363a560e74e0b69b6afa324e03b6ecc3fc"
+    },
+    "assets/items/badge-wine-white-silver.webp": {
+      "size": 12400,
+      "sha256": "b6d9da22e5f52b77780b747b568d9fc2256b4863eceba1112b3abcc7226c81d8"
+    },
     "assets/items/barrel-stave-armchair.r90.webp": {
       "size": 12216,
       "sha256": "00c08c3adb1cece56f82c9e03377228ecbea8ddb276b887945373907d3cec2cd"
@@ -580,6 +1036,22 @@
     "assets/items/floor-cushion.webp": {
       "size": 10034,
       "sha256": "1b4ac2b889d3ac3eaba44beb891487bb55280241d4953fc05701ae1fb2e611a2"
+    },
+    "assets/items/four-leaf-clover-rug.r90.webp": {
+      "size": 45336,
+      "sha256": "73ed4e6988c78a2b18c270267f453cbe34cfd5e83fb0dc69626ce740e888bc78"
+    },
+    "assets/items/four-leaf-clover-rug.webp": {
+      "size": 45246,
+      "sha256": "8c915db8ede805107a1c0e54ee1ccfb81a0af0e2d3d57d0730fa3dc7658b3913"
+    },
+    "assets/items/friendly-ghost-plush.r90.webp": {
+      "size": 8482,
+      "sha256": "a4d6d12fd4acdce0f8285bc66919bd9ee759dffd90f662a60786865012e9e9da"
+    },
+    "assets/items/friendly-ghost-plush.webp": {
+      "size": 8342,
+      "sha256": "171edf163daf540df173eff5054209f6ee40ccc35f5739f24c28fb6296cb607f"
     },
     "assets/items/frozen-pond-rink.webp": {
       "size": 22858,
@@ -826,32 +1298,32 @@
       "sha256": "842aab01d3fbb041a72a240ba54926c73a4d56dfc3e1ffa6932aa68a0dc5ac13"
     },
     "assets/pets/beer/rive/barrel.webp": {
-      "size": 104904,
-      "sha256": "32d219c253fd115d09bc877e13494964901380af3083ea094cdc86132149fbd8"
+      "size": 69290,
+      "sha256": "0b9e50ea0a0d9c68e426c5ef0e181f761df18e407107a8e5bbdba0d9d73f7444"
     },
     "assets/pets/beer/rive/bed.webp": {
-      "size": 118618,
-      "sha256": "fa77374f9e67cec446a4de455ac5a2842734c66d3c43117de669287503853ea4"
+      "size": 79942,
+      "sha256": "4e960f4303ad4cd69bccb94669e7753eb8b835fbf0136b2d014c0665f91ab7ea"
     },
     "assets/pets/beer/rive/egg.webp": {
-      "size": 97772,
-      "sha256": "1d23e3fa0e3d9dce6a3024f301e019ba83e740f8ed939e6eb881b27fb3506800"
+      "size": 48670,
+      "sha256": "24379e689551460d709fc6030d68f2144a90113f2b06412deaa9b4daef8c2961"
     },
     "assets/pets/beer/rive/glass.webp": {
-      "size": 107086,
-      "sha256": "0634025d17db3fc1ecb332e66f0db8d2ebfe6a444ef5ccd6e6cd747c66dee8ee"
+      "size": 57860,
+      "sha256": "90046759461ba3d562f8931440040cb95908fc7c3b1b8cb63b6db86f2518b3a8"
     },
     "assets/pets/beer/rive/heart.webp": {
-      "size": 93212,
-      "sha256": "d1f0bc2b2967686db02f3dcace0863ab6d81cd6e561a754e26891a4d08c4d891"
+      "size": 32600,
+      "sha256": "3670b73cbea78cc061507eaface21ee64d382b0097e7e1aaf8f1c2b176c18919"
     },
     "assets/pets/beer/rive/s1-base.webp": {
-      "size": 390490,
-      "sha256": "1513d85b2d582d404e90aaab7278834ecb2d7a2e7250583f2725358f5db87768"
+      "size": 101622,
+      "sha256": "dc7e999f1372be2f3c5bb7b4d844cbd9a61dd762d9a0fed722236803a87b8c88"
     },
     "assets/pets/beer/rive/sparkle.webp": {
-      "size": 115306,
-      "sha256": "c94d59c23936b6115e809e66c8781b0588aa0a43768f8a03e238f69e8e6a154e"
+      "size": 47270,
+      "sha256": "c6e9d9a3c6627f300784b2bf761be3866b6ae474ad4fef4bfc0e44db1cfd8c04"
     },
     "assets/pets/beer/skins/s2-house.webp": {
       "size": 159990,
