@@ -393,6 +393,10 @@
       "size": 9556,
       "sha256": "8fe917ed8f9badcfc3c3cd79c5af0b5270d4291989b97bc2f4b705df9cb37865"
     },
+    "assets/items/birthday-cake.webp": {
+      "size": 8758,
+      "sha256": "b9e64348a7fbaa4b9033b0ea2bd96c0624351d28b5bcbf34b092879168113541"
+    },
     "assets/items/cobblestone-yard-floor.webp": {
       "size": 117676,
       "sha256": "39d0836e6c4cd5972db8132e8187ec9bd780c37d8da12d0b3a21e0f3478b66f2"
@@ -404,6 +408,10 @@
     "assets/items/copper-kettle-fountain.webp": {
       "size": 43396,
       "sha256": "71953401389094b7a531bc8a3eb9fc5e320fcf0ba2dff23341e63783f40270e5"
+    },
+    "assets/items/countdown-clock.webp": {
+      "size": 8700,
+      "sha256": "28febb60bd33a0b0ef254f74c2b0d54278de73feb9bd07be76d00316a0834030"
     },
     "assets/items/cozy-round-rug.webp": {
       "size": 38572,
@@ -420,6 +428,10 @@
     "assets/items/driftwood-hammock.webp": {
       "size": 29214,
       "sha256": "bfa1aa0e2f429d48b272521261e3d21a28d73761018b9bbb4cfdcb70fefff7e4"
+    },
+    "assets/items/firework-night-wallpaper.webp": {
+      "size": 105940,
+      "sha256": "305af9616f02ddbb1bebb51512bcb17a80a31a87804405444aa5ab2597ad6f72"
     },
     "assets/items/floor-cushion.webp": {
       "size": 10034,
@@ -444,6 +456,10 @@
     "assets/items/grape-stomp-tub.webp": {
       "size": 7604,
       "sha256": "89063daf43f6c22e6f1229199b9a85b54b742c80121d0ce143edd46c6cadb05f"
+    },
+    "assets/items/harvest-moon-wallpaper.webp": {
+      "size": 43638,
+      "sha256": "d2b5b2844ae04f140038cbf4b0a38cd2379c3c1e178cd07be80bc3f29327e47b"
     },
     "assets/items/herb-pot-shelf.r90.webp": {
       "size": 32162,
@@ -472,6 +488,10 @@
     "assets/items/papel-picado-garland.webp": {
       "size": 32594,
       "sha256": "a37e43756d50f7c04adc6b11caca0b37910a23573ce1d5600ac471e7531008d8"
+    },
+    "assets/items/pet-birthday-bunting.webp": {
+      "size": 13592,
+      "sha256": "d2224fae7f3674298723039a46b0a74ad4ee31433493de40ebf5f759c77c4f07"
     },
     "assets/items/picnic-table.r90.webp": {
       "size": 49190,
@@ -508,6 +528,22 @@
     "assets/items/pretzel-basket.webp": {
       "size": 15124,
       "sha256": "5c7f91b03414b31a81556379b3ff716dc04d72dde3435ffc541bbcbf9d1e2ffc"
+    },
+    "assets/items/pumpkin-lantern.r90.webp": {
+      "size": 8428,
+      "sha256": "5bcfafd53c80b940c46c4ff14bfc1db6f9cc6d1d584b21172e9827e3b2b8f315"
+    },
+    "assets/items/pumpkin-lantern.webp": {
+      "size": 9146,
+      "sha256": "82814f3ba7f0dabe45048be839172531d1e195f09624a2c4f8033e5d37b976cb"
+    },
+    "assets/items/rainbow-arch.r90.webp": {
+      "size": 22446,
+      "sha256": "0295ce619bc1ca16b0b849f82e5597a73bd0a4873c7cc3d4a281b3e05ad1f924"
+    },
+    "assets/items/rainbow-arch.webp": {
+      "size": 21902,
+      "sha256": "f204dccfa4595958ee79d5409f3ecb37fd8aeeb801dd0aa50f2d6842a15ea633"
     },
     "assets/items/reading-lamp.r90.webp": {
       "size": 8524,
@@ -556,6 +592,10 @@
     "assets/items/timber-plank-wallpaper.webp": {
       "size": 100982,
       "sha256": "26da6ea7c9a6b211e5367d5cb2fcd8e5c1b63e6bc8f9d4ec02eac1222e7a8090"
+    },
+    "assets/items/town-founding-plaque.webp": {
+      "size": 6786,
+      "sha256": "c84d0ac1ea24261177905df6760a7ade599fb6242fbff64048b7be26b957f0a5"
     },
     "assets/items/wooden-side-table.r90.webp": {
       "size": 8510,
