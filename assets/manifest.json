@@ -565,10 +565,6 @@
       "size": 9682,
       "sha256": "072da348d8d0b84e2ef9f0ed951feead0a73443d956aacbc3b290f91dec86ced"
     },
-    "assets/pets/beer/beer.riv": {
-      "size": 287255,
-      "sha256": "d39e4e0dc4d0b2a84d393bef44956f9b6f460005af0a5e2ceb1574b54f61f2ee"
-    },
     "assets/pets/beer/egg.webp": {
       "size": 35762,
       "sha256": "ad59dc1c6f4e0fa7b69a4efc7c715f1d0e526435a6346e2d2464e4a193e12ae2"
@@ -608,6 +604,10 @@
     "assets/pets/beer/props/waffle-flip.webp": {
       "size": 26778,
       "sha256": "5d076a95f70dce025f21d4b46ce9713ecb575472d92be2b5547f18533ce416e3"
+    },
+    "assets/pets/beer/rig.json": {
+      "size": 274434,
+      "sha256": "840476043181db9e74a8ee39fa2af35f7a195b1997afb02579ed0b21fe55a38d"
     },
     "assets/pets/beer/rive/barrel.webp": {
       "size": 104904,
@@ -677,6 +677,22 @@
       "size": 37690,
       "sha256": "21ea3b614146b159f1f04b3e5cb1c2f667712e6ed39fb934516b8dec17f08da8"
     },
+    "assets/pets/gin/rig.json": {
+      "size": 185851,
+      "sha256": "59037115fa236687108a66c6499be306059d4019abe662177ac46f0abbbdcaea"
+    },
+    "assets/pets/gin/rig/curled-nap.webp": {
+      "size": 41448,
+      "sha256": "cdae83764fe23df42138f23153f8d02ef9983bcb7497a84644885c10a4e7dfa5"
+    },
+    "assets/pets/gin/rig/watering-can.webp": {
+      "size": 30494,
+      "sha256": "037ecdbbb2b5f7dcdc71b88de3c8a2dd17509ca42c548c93916acb63dbdde5be"
+    },
+    "assets/pets/gin/skins/s1-base.webp": {
+      "size": 229650,
+      "sha256": "fb6814664b9d002ff74cfc1ef5043323c4d797b7426c18ea73f801705a74b904"
+    },
     "assets/pets/rum/egg.webp": {
       "size": 35648,
       "sha256": "30f74af296fa54c681a7793372d063132a2ca00000432c09e968a5d56e571b1e"
@@ -708,6 +724,22 @@
     "assets/pets/rum/props/star-whistle.webp": {
       "size": 24272,
       "sha256": "a3ecff4d1ce2c67ec35bff9f0a2507831fd09c1b920734678b9925ddfbd3a0e6"
+    },
+    "assets/pets/rum/rig.json": {
+      "size": 156295,
+      "sha256": "c2293627c8812bb0e36a9c716d97dfefe6a76fdd062caab1d597ee40b3d305da"
+    },
+    "assets/pets/rum/rig/coqui.webp": {
+      "size": 34266,
+      "sha256": "c86698d5fbbe9dafd8869331416f3ec7b627f9fd1ca3f62c7dd04fbe1844a9f8"
+    },
+    "assets/pets/rum/rig/ships-wheel.webp": {
+      "size": 57466,
+      "sha256": "7b617ec27b913b5ba84730152e35b9c057f4b019ca617f207e25a6b75e71cbc6"
+    },
+    "assets/pets/rum/skins/s1-base.webp": {
+      "size": 191634,
+      "sha256": "b0e1c82daf5c66193c4a3258d266d6af18c028b493c7ad93ec79426465b195f7"
     },
     "assets/pets/tequila/egg.webp": {
       "size": 28934,
@@ -748,6 +780,22 @@
     "assets/pets/tequila/props/sunbeam-spin.webp": {
       "size": 31750,
       "sha256": "bc51442cbb5434f482bfce6658a33f002f224162c5cd15252e5826f99b6a4c89"
+    },
+    "assets/pets/tequila/rig.json": {
+      "size": 176999,
+      "sha256": "b20f6460d0da0b373f52c48a44db56f4f32e08f075cc7535315e29f197a4a419"
+    },
+    "assets/pets/tequila/rig/golden-sparkles.webp": {
+      "size": 29610,
+      "sha256": "c03f6047af42cfc2b2c8f60abac79db6cd65ecbbb87267ca6bdb7fa31bfa79d7"
+    },
+    "assets/pets/tequila/rig/sunbeam.webp": {
+      "size": 28814,
+      "sha256": "4a2a84075d4777b163ac7530c34a6654e20a3be5015023d3ff35fad7569138ab"
+    },
+    "assets/pets/tequila/skins/s1-base.webp": {
+      "size": 205862,
+      "sha256": "246efcfc0e6dce48f2b8a3ca1da1373b1905e06dc2f7deda84e958a4f8d6ea9b"
     },
     "assets/pets/vodka/egg.webp": {
       "size": 34338,
@@ -797,6 +845,18 @@
       "size": 20134,
       "sha256": "35b45bb01486e2edd3e6a913ff50b1e7a41f2b0f5005afa329c0a623e969d115"
     },
+    "assets/pets/vodka/rig.json": {
+      "size": 155568,
+      "sha256": "16e5f58d6d84f30be3582feef18dcf2a9eb37ed4d2d113540a5d7da67a8cc0bb"
+    },
+    "assets/pets/vodka/rig/skate.webp": {
+      "size": 65984,
+      "sha256": "7fe0e202bca5d04527270c882ce828d88389d29903a7ec832b51a1f2a9257309"
+    },
+    "assets/pets/vodka/skins/s1-base.webp": {
+      "size": 163410,
+      "sha256": "87725f8aeab1a651b1c628edcd2b33151ddbfd6fbee26dc01409d9f9721a342d"
+    },
     "assets/pets/whiskey/egg.webp": {
       "size": 39142,
       "sha256": "33981dc8de06e144b52ba0adcfcb81d199018a9d219de102f1632c272af5e42f"
@@ -845,6 +905,22 @@
       "size": 33670,
       "sha256": "1d7351b771bb5e0f97d64ad178b518df463b37446429fd15bf4ec554f8eb5659"
     },
+    "assets/pets/whiskey/rig.json": {
+      "size": 157729,
+      "sha256": "749f8a8d30e6d8077a88ead49692fa305098efa2feffaecc2fbfeaa5816ca347"
+    },
+    "assets/pets/whiskey/rig/book.webp": {
+      "size": 23282,
+      "sha256": "0409de8fb271cc95d4304fd05d580aacf1a9f20a1d999020b7151f4b97575198"
+    },
+    "assets/pets/whiskey/rig/spectacles.webp": {
+      "size": 37376,
+      "sha256": "07a7adbefb179af8066a6f2171ce73db5149043742be27961b44e09ff5388985"
+    },
+    "assets/pets/whiskey/skins/s1-base.webp": {
+      "size": 209502,
+      "sha256": "eb92819fe042a0328a78ed8b62db890ff464c74c38b2dd77f641ab243884ba93"
+    },
     "assets/pets/wine/egg.webp": {
       "size": 34942,
       "sha256": "64e6ff4a6a9cbbe7a4a02789daedfa7918a29360115a1ed15eb95cc0fbca3345"
@@ -881,13 +957,13 @@
       "size": 27436,
       "sha256": "f075ab59fad42fa20fd96e32689892212c2d1e1f30f90e18c048ce3d7aa2a01a"
     },
+    "assets/pets/wine/rig.json": {
+      "size": 196970,
+      "sha256": "9faf1bc8ad2f0d1970cde0a3b623a50236c61d969f6c68e9d1cf32775129f0c7"
+    },
     "assets/pets/wine/skins/s1-base.webp": {
       "size": 201572,
       "sha256": "5ac6ae19a06a96aabaf0ee4a509783ae8186cdd5400a1db8084943373c0e865d"
-    },
-    "assets/pets/wine/wine.riv": {
-      "size": 223701,
-      "sha256": "13f2e969fc5e62a977d98f43e6bd7caf0f66766e0b4aa72b99208100e635ccfb"
     },
     "assets/town/buildings/beer.webp": {
       "size": 89576,
@@ -1189,9 +1265,41 @@
       "size": 33944,
       "sha256": "08bf8d7c264bad11c42d09c2a1f300dab20ec8a4b21bcd401905fea460664ffb"
     },
+    "assets/ui/badges/set-beer-garden.webp": {
+      "size": 34270,
+      "sha256": "6c53e2db7c2f9e70a7789ced3222f9d54876687d10c788d8a39f4b9c9d6fd93a"
+    },
     "assets/ui/badges/spotlightTour.webp": {
       "size": 31790,
       "sha256": "3013ddcfa26904fb9ba920a24fe0c35db9c0e0a417533098a36aee5a9b49132c"
+    },
+    "assets/ui/badges/streak-13w.webp": {
+      "size": 33080,
+      "sha256": "476a1ce746a83425302a54ce066aea2cba1250408aab4d8aa67a1b8c2ffc554d"
+    },
+    "assets/ui/badges/streak-26w.webp": {
+      "size": 34128,
+      "sha256": "23d614b377f104742af5a8354751c495057b80cd318c0ec88c26a2a8ef6cca2c"
+    },
+    "assets/ui/badges/streak-2w.webp": {
+      "size": 32260,
+      "sha256": "4106396c48fefa64dd80559639b960cb40e9316be7e939b602c01d0892b54562"
+    },
+    "assets/ui/badges/streak-39w.webp": {
+      "size": 34080,
+      "sha256": "462d2d410dc0d5b25dd2465ac84c4db6681cac9e5a78fe11b4af7c73dfea913a"
+    },
+    "assets/ui/badges/streak-4w.webp": {
+      "size": 32148,
+      "sha256": "3a960f4874d4c5ba1adffe44181c6f4a20f3973de9a1f0744bd4a4dd548470f0"
+    },
+    "assets/ui/badges/streak-52w.webp": {
+      "size": 37236,
+      "sha256": "5349d293776f36b510320ceaad5f926f2d9448219ae34015823af75692d77429"
+    },
+    "assets/ui/badges/streak-8w.webp": {
+      "size": 32550,
+      "sha256": "1d7ca4812b1f0da1cf7bf647287284e43831047560c30ef46b6c4c0bc624089a"
     },
     "assets/ui/badges/trickCollector.webp": {
       "size": 32166,
@@ -1217,6 +1325,74 @@
       "size": 10114,
       "sha256": "9e2ccc65f392623e5724d31bb7ac7cd1848d39ad7b4b4c6c3caa82c807faaa5d"
     },
+    "assets/ui/icons/back.svg": {
+      "size": 3974,
+      "sha256": "ed5320341ebdd4843d3e83ec1be3af1dd1903e8b0244b39c19a3c72dcb24fdbe"
+    },
+    "assets/ui/icons/close.svg": {
+      "size": 4172,
+      "sha256": "1fd2cafa23cbef744df8d43f0640482f3cef97ba87765ed6526331c235b4ff42"
+    },
+    "assets/ui/icons/friends.svg": {
+      "size": 5523,
+      "sha256": "cf27a9ac5b2982395f924472f9449669349851219a7b567e789a608682dfb0c3"
+    },
+    "assets/ui/icons/info.svg": {
+      "size": 5110,
+      "sha256": "634b9e230f7aa6df1b5e5b8db6e02164d135bb7b07e41056a217b2ea10e38ec7"
+    },
+    "assets/ui/icons/leaderboard.svg": {
+      "size": 7228,
+      "sha256": "b89a2d6b64c66e1886468d4883d9a0c6220ddbf465fae5024214d10b54af2e60"
+    },
+    "assets/ui/icons/me.svg": {
+      "size": 4014,
+      "sha256": "f69d94ae0c4c3608f32856400671ac73b1c79215b05ea3166bbb19fd78a839f3"
+    },
+    "assets/ui/icons/move-down.svg": {
+      "size": 3931,
+      "sha256": "66a3b266d7c90b78959149432c7e0c3c7593bd1c76193d8c0f779516a22c2084"
+    },
+    "assets/ui/icons/move-up.svg": {
+      "size": 3930,
+      "sha256": "91947c602c6e2c572ed3e877c0667cce918b43603525277e5e84cc5b3995b424"
+    },
+    "assets/ui/icons/pets.svg": {
+      "size": 5460,
+      "sha256": "caec4f39abac21b0cf9b40bcf551008dc36f05228709b543409d3defd3903330"
+    },
+    "assets/ui/icons/rotate.svg": {
+      "size": 4688,
+      "sha256": "194d4f0e50a24ea399d1f772c852f007d120570327d50a39a79420f3d7e8bede"
+    },
+    "assets/ui/icons/search.svg": {
+      "size": 4894,
+      "sha256": "c9ab6fb538df283056fd33b1383481d4f7271dff35970ba7367cbe0bf0dc11b4"
+    },
+    "assets/ui/icons/shop.svg": {
+      "size": 6517,
+      "sha256": "816dd7c047ee58464ea7c53ba12216ba41886e17f8b288f6449f96e0788418c0"
+    },
+    "assets/ui/icons/sync-waiting.svg": {
+      "size": 4257,
+      "sha256": "8e09b7645e0f91cc0fb5bc496128f3a18903591f3ec3bab7c2defbeedbf203ad"
+    },
+    "assets/ui/icons/time.svg": {
+      "size": 6094,
+      "sha256": "c01118c337b6044d2f28dfbc51923227fb19bb34ae879fd22fb9d04290e578db"
+    },
+    "assets/ui/icons/town.svg": {
+      "size": 7165,
+      "sha256": "6d72f337133f9e7bfd0bfce9dd5e4f2f2201b2dadca81b7157fd99297868e5ba"
+    },
+    "assets/ui/icons/zoom-in.svg": {
+      "size": 5995,
+      "sha256": "b0c38e7e0271f3ed21ce449a18caa1b201120b93713a3485e0f7e56a070584d2"
+    },
+    "assets/ui/icons/zoom-out.svg": {
+      "size": 5004,
+      "sha256": "b3047cb4459aa59e484b80706bf235f63dadcff14fa0ae9246b4d8e417d96542"
+    },
     "assets/ui/logging/beer-bottle.svg": {
       "size": 266,
       "sha256": "d529284c6e77bf84725f080b3f31e11b8d37d6ff2304fa437ab1c081136d13a4"
@@ -1233,9 +1409,25 @@
       "size": 252,
       "sha256": "f8e1dc08fec8e24078667a08b26d7e967243bcb7f320a8043d81bb26e86a74af"
     },
+    "assets/ui/logging/cider.svg": {
+      "size": 7572,
+      "sha256": "c09e0e2512e75838b0e566ea7667a35d357e1927bd7772530df3ece1f804a8da"
+    },
     "assets/ui/logging/cocktail.svg": {
       "size": 225,
       "sha256": "2ea6915c6b6c0f2f25e68f155a5ce3c43046c4ac286548d023b41a6a8d9346e6"
+    },
+    "assets/ui/logging/custom.svg": {
+      "size": 8205,
+      "sha256": "4bc0f85823b3932704d040b37559d5d3b79babda65673c52a11984f60975bcfb"
+    },
+    "assets/ui/logging/sake.svg": {
+      "size": 6556,
+      "sha256": "af527a8c2e1eb21913efaecee8b1413a5ea24620504be8261690904ad540819c"
+    },
+    "assets/ui/logging/seltzer.svg": {
+      "size": 8604,
+      "sha256": "60941dbf43d849e37b629a4e2bcd2878f9713f0f298b93eeb9f6de24b04fe95f"
     },
     "assets/ui/logging/spirit-balloon.svg": {
       "size": 255,
