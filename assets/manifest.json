@@ -1,6 +1,26 @@
 {
   "schemaVersion": 1,
   "files": {
+    "assets/accessories/tequila-house.webp": {
+      "size": 11410,
+      "sha256": "9562a7ccba787b75c2f4bc182fad13c2ccdfb8bc774fc7fe6d96663f2f2d6ba9"
+    },
+    "assets/accessories/vodka-house.webp": {
+      "size": 11578,
+      "sha256": "d191561df6c10aea51a3a72ffb3ec602aa6d6c89f946c4f5411aba3321630697"
+    },
+    "assets/accessories/whiskey-japanese.webp": {
+      "size": 12912,
+      "sha256": "adaafbaf96b22c332f651301adaf25020b2492fc4801a460a0c590487472fc06"
+    },
+    "assets/accessories/whiskey-scotch.webp": {
+      "size": 13108,
+      "sha256": "fcfca878df8fddda85db3d7d5e8205edfdc940aa64602b17adcea4698bdcbeef"
+    },
+    "assets/accessories/wine-house.webp": {
+      "size": 10954,
+      "sha256": "491ec42a5456bab7589a6e8a04be6e43fc9feb5917e83c614e2ef6ed8ab5b5bf"
+    },
     "assets/app/icon-512.png": {
       "size": 360564,
       "sha256": "ece9a151f73f085e616ca2e59787671872efbf075e5f1377b1416fc69f8e445b"
@@ -392,6 +412,18 @@
     "assets/hybrids/breezehop/tint.webp": {
       "size": 14012,
       "sha256": "0a0e0c431fee4723e8cd00fe7ce1b30755c4c77eaae29ac5f92bfef2c81be21b"
+    },
+    "assets/hybrids/brightquill/rig.json": {
+      "size": 80156,
+      "sha256": "ee0bebd2d4cceab607dcdda864a52dfb420431584bba80ab3a9df520ceb9fb1e"
+    },
+    "assets/hybrids/brightquill/skin.webp": {
+      "size": 199838,
+      "sha256": "f0422cc77bd7631dd284b4a10151fcd53d9a7ddbf5090d170e2ca937d0ad7826"
+    },
+    "assets/hybrids/brightquill/tint.webp": {
+      "size": 15470,
+      "sha256": "194812fedfc0081dee02772b9755f2e002cff086bbc60c78cbb9aefa8433b8ee"
     },
     "assets/hybrids/duskfox/rig.json": {
       "size": 114991,
