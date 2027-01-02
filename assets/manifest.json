@@ -377,6 +377,10 @@
       "size": 161756,
       "sha256": "e0144c54bed4726ddf2bcb60680bb5f3c929c799be508d1f5882f74b2fbf07ef"
     },
+    "assets/hybrids/barrelhoot/tint.webp": {
+      "size": 28352,
+      "sha256": "6d5f4ebff0336ed68f2e01d16435f5dd15bc0443eb70da69f6d96d8d91b2eebd"
+    },
     "assets/hybrids/breezehop/rig.json": {
       "size": 81847,
       "sha256": "2ba2e079375e97c3e99e7a034ea8782673b058ec3759c877b4d0a812e6a81f84"
@@ -384,6 +388,10 @@
     "assets/hybrids/breezehop/skin.webp": {
       "size": 127794,
       "sha256": "33bb575be08ecedee1f7f6c2f88cf7a75bd97a54ed816ae894e90da87edcbee5"
+    },
+    "assets/hybrids/breezehop/tint.webp": {
+      "size": 14012,
+      "sha256": "0a0e0c431fee4723e8cd00fe7ce1b30755c4c77eaae29ac5f92bfef2c81be21b"
     },
     "assets/hybrids/duskfox/rig.json": {
       "size": 114991,
@@ -393,6 +401,10 @@
       "size": 197644,
       "sha256": "908cd3fa2523da8f24a55ef542c304811b59e0951bea072e5033fdf9b7a13522"
     },
+    "assets/hybrids/duskfox/tint.webp": {
+      "size": 30746,
+      "sha256": "54ff0b21ac9db8dc6f057dce51d93ade2025c80ff162cda6c57919269cfbcf0e"
+    },
     "assets/hybrids/frillfox/rig.json": {
       "size": 113129,
       "sha256": "bb1774cd127183612e1d881fb7b5a8260556c5bdbef9e737923984c8ba5a0adb"
@@ -400,6 +412,10 @@
     "assets/hybrids/frillfox/skin.webp": {
       "size": 194488,
       "sha256": "4a7cbbabc7a8b999b12b0e9c6fd47e8f2097cfe1b6f308f96eee45636cde3e82"
+    },
+    "assets/hybrids/frillfox/tint.webp": {
+      "size": 38686,
+      "sha256": "f3212fd71d81edb8677791d8b1f34bdf8f3a9b712074fbcda20a2b07af9bd7ce"
     },
     "assets/hybrids/frostcub/rig.json": {
       "size": 100054,
@@ -409,6 +425,10 @@
       "size": 131202,
       "sha256": "0f332b55acc62f8693cea1a66f1317d87819d70dd3436cd2e2a5cf96445445ec"
     },
+    "assets/hybrids/frostcub/tint.webp": {
+      "size": 18452,
+      "sha256": "c1edc985aa605b70c24a2da8a7d9e7e08954a98a34dcc4d9a2e82f3c7c321326"
+    },
     "assets/hybrids/frostquill/rig.json": {
       "size": 64324,
       "sha256": "46fbc5dfc3607d7d4377e6dda2f49302856a07c9dc3c0dc5cec46cddf2c330b8"
@@ -416,6 +436,10 @@
     "assets/hybrids/frostquill/skin.webp": {
       "size": 134728,
       "sha256": "476920ed630c57c24b024012c85bc6a480f706ac32aa05561a3300135aaf5df2"
+    },
+    "assets/hybrids/frostquill/tint.webp": {
+      "size": 18756,
+      "sha256": "3e4827d1cadb5d69cbc503b6ec44ced4b05cda2c607ab7fa8a485f15ade079e8"
     },
     "assets/hybrids/gillybear/rig.json": {
       "size": 113982,
@@ -425,6 +449,10 @@
       "size": 171198,
       "sha256": "ce71e29fa20f4898aab07189bf00459fbcd0f21c6a025152af03a1d901134671"
     },
+    "assets/hybrids/gillybear/tint.webp": {
+      "size": 34624,
+      "sha256": "77c9c01c4ab7c35d856592e2fd79eb8bc547ceef79ac2df0deed36b5c4c8c291"
+    },
     "assets/hybrids/lumikit/rig.json": {
       "size": 104347,
       "sha256": "8c7b37858aaff7801258357007f7ac5af7b6166be3fefb6e905e0ad1a3c8fe16"
@@ -432,6 +460,10 @@
     "assets/hybrids/lumikit/skin.webp": {
       "size": 173420,
       "sha256": "d446dd25433b95529d8951db4a06cd6ef46995c1c71e072c78145c83356bbea4"
+    },
+    "assets/hybrids/lumikit/tint.webp": {
+      "size": 29128,
+      "sha256": "3522fe809169e3b91dd212d5e4c908c86de15185e6f2fb104991b69dd43944b3"
     },
     "assets/hybrids/moonfrill/rig.json": {
       "size": 85348,
@@ -441,6 +473,10 @@
       "size": 193574,
       "sha256": "54000cfcd4ff54e9a3bdf33e075f1b88780fde0757e9e8ffb4c49381c7cc2d3c"
     },
+    "assets/hybrids/moonfrill/tint.webp": {
+      "size": 24236,
+      "sha256": "18083c29e9d7d0cf1e5d9132662223d06026c3c1b68feb8ba5a461fd73d0d203"
+    },
     "assets/hybrids/plumefox/rig.json": {
       "size": 115596,
       "sha256": "4b4440f9e824512fa396d87ecbe2ab9f847fec2caab61c346e0a0faa3bcfc4a6"
@@ -448,6 +484,10 @@
     "assets/hybrids/plumefox/skin.webp": {
       "size": 196026,
       "sha256": "0f2007f8c78b4595f18109e6278613389310bdfdf8c717e0158ff7253c65445b"
+    },
+    "assets/hybrids/plumefox/tint.webp": {
+      "size": 33434,
+      "sha256": "c4c7ce410049a8882457e9f724acb50076547bfac9f0014d911e9713611fc031"
     },
     "assets/hybrids/quillowl/rig.json": {
       "size": 97823,
@@ -457,6 +497,10 @@
       "size": 189254,
       "sha256": "90cb3a17a562aa474f27152e27a8edf8b7707782195f39bd907261f2aae35d96"
     },
+    "assets/hybrids/quillowl/tint.webp": {
+      "size": 27034,
+      "sha256": "f0c60f9bd924a66bba0e6adeed6afee105676e4cc4f2da2b0ca7ebe8e7e2a976"
+    },
     "assets/hybrids/rosequill/rig.json": {
       "size": 111229,
       "sha256": "cd4869e3ba46b01b9ffb1ef918d79150c75189a01126b7ea18e5d0607f84ceaf"
@@ -464,6 +508,10 @@
     "assets/hybrids/rosequill/skin.webp": {
       "size": 227882,
       "sha256": "9d27c762046d17916cd655c147a27ceb739f6d796b1493f84a310f3cd49ecd89"
+    },
+    "assets/hybrids/rosequill/tint.webp": {
+      "size": 42528,
+      "sha256": "b59565f036664fb6a03aec7403dcdd8c0cd894efc251f1e640867b5da90d88e4"
     },
     "assets/hybrids/sailcub/rig.json": {
       "size": 102793,
@@ -473,6 +521,10 @@
       "size": 152864,
       "sha256": "3d7db7795ff4810c46024ce272bac8855bf963d429bf6acad0df36853b1a01f1"
     },
+    "assets/hybrids/sailcub/tint.webp": {
+      "size": 28912,
+      "sha256": "71a78f137624ec928c12743f5698f304d6dfc9011595173ba823ca4a70f3214e"
+    },
     "assets/hybrids/seahoot/rig.json": {
       "size": 84944,
       "sha256": "b96bea84c0208eca563ed68b919c7a62900e9401b269eacb08f5564d128d5716"
@@ -480,6 +532,10 @@
     "assets/hybrids/seahoot/skin.webp": {
       "size": 171958,
       "sha256": "a6909cb0e753198f1f98e082eb27339cf5cea0560aa9b426c226102356cf5cdc"
+    },
+    "assets/hybrids/seahoot/tint.webp": {
+      "size": 24346,
+      "sha256": "c9291ce7d1f27f0e08355c8168bae51a4326749b9e1970d9729dfda0662bb6a7"
     },
     "assets/hybrids/snowhoot/rig.json": {
       "size": 89956,
@@ -489,6 +545,10 @@
       "size": 148954,
       "sha256": "3b338a6da13c0adadd08da68f645e3d39a3b6edf7597397a2556f86792aa5fc2"
     },
+    "assets/hybrids/snowhoot/tint.webp": {
+      "size": 19622,
+      "sha256": "9d2d5f013f2d8481af03f1d6bc0d4b8c3f2489c9cd8fbc1589f2090dbf1a4f04"
+    },
     "assets/hybrids/snowlotl/rig.json": {
       "size": 113812,
       "sha256": "c7e06e81f4512b730723b7b61e3d0881fd265b77b62ad17749a40ea97d157f7a"
@@ -496,6 +556,10 @@
     "assets/hybrids/snowlotl/skin.webp": {
       "size": 242390,
       "sha256": "bcb551818c5af7dc6cba3af2f4b693cee54fb6215288b3a7f468bf1e62bae902"
+    },
+    "assets/hybrids/snowlotl/tint.webp": {
+      "size": 21816,
+      "sha256": "05de26c51a19b9b4cbaa3d376921d52422887e22aa7c95c8f3aacd05759bb3a8"
     },
     "assets/hybrids/thistlecub/rig.json": {
       "size": 117430,
@@ -505,6 +569,10 @@
       "size": 153774,
       "sha256": "4408a3f5e90c994d6a91fb97875947e6584e29ea527dc33c304ab9064299e3ac"
     },
+    "assets/hybrids/thistlecub/tint.webp": {
+      "size": 27234,
+      "sha256": "f7c442ba3b9f92353f3e9a02456cef18fac2ff1f44beca58d9aed51d81735d55"
+    },
     "assets/hybrids/vinecub/rig.json": {
       "size": 117063,
       "sha256": "627f721f93a542f40ed75be72d79733297bcc1c6fa6434e2034bffeeac601d0a"
@@ -512,6 +580,10 @@
     "assets/hybrids/vinecub/skin.webp": {
       "size": 179384,
       "sha256": "e94f4e51958d4cb744ffdb5e368873acb06fa60edd0fb4edc2c91b8ebf157d60"
+    },
+    "assets/hybrids/vinecub/tint.webp": {
+      "size": 27146,
+      "sha256": "56f09e03ad42b7498916a3e1f43687294061e1a639ea913fe444298125515e19"
     },
     "assets/items/agave-planter.r90.webp": {
       "size": 9774,
@@ -1357,6 +1429,42 @@
       "size": 139188,
       "sha256": "63c27ab6ef01608ff0e712140bed9236c0ae689d50349572e01604140d0409ef"
     },
+    "assets/pets/beer/stills/s1-base.webp": {
+      "size": 33758,
+      "sha256": "2b703b4e8e752c3f717ec1d369e84d8ef7eef57135924f998a08fa38f49fe043"
+    },
+    "assets/pets/beer/stills/s2-house.webp": {
+      "size": 30708,
+      "sha256": "71e115baed23ab55ee819d43bd9d1f0fee6c6ffad43dd3ae801e1ccb3143e8aa"
+    },
+    "assets/pets/beer/stills/s2-ipa.webp": {
+      "size": 31848,
+      "sha256": "eecb18a212e2917d2d823add4d436f1c886e7f63489d0f7ef89b1c1e99b53c8b"
+    },
+    "assets/pets/beer/stills/s2-lager.webp": {
+      "size": 36354,
+      "sha256": "6c0fba94de9d756d99beee662537a208c37be478c8cb943fab4935b15de1667a"
+    },
+    "assets/pets/beer/stills/s2-sour.webp": {
+      "size": 33336,
+      "sha256": "a86cad7d6b4d5b79caeeac8d3cc5be452e9f22b67c7143f5f51a1681d9178c16"
+    },
+    "assets/pets/beer/stills/s2-stout.webp": {
+      "size": 32978,
+      "sha256": "08f5ccd728caba5cfdea769452396feac0275a14445ff4fcf8921828f5a2979c"
+    },
+    "assets/pets/beer/stills/s2-wheat.webp": {
+      "size": 31534,
+      "sha256": "bca4df544e0bac80aacc64899df0f11e98ed245bf45ca76d171a071b023fae36"
+    },
+    "assets/pets/beer/stills/s3-house.webp": {
+      "size": 31230,
+      "sha256": "38b8c33a89ac3184806edec8be1c45de69f1d02881943d9b2668bf72f3cdc010"
+    },
+    "assets/pets/beer/stills/s3-lager.webp": {
+      "size": 33508,
+      "sha256": "eac3ca4ef4ee99ebabb618b20f2f2e10e4371231e03fde3aaa82ca005dc6084f"
+    },
     "assets/pets/gin/egg.webp": {
       "size": 30534,
       "sha256": "ff239be30e0ebc60047064a39091574ad58c525cd0e5a0910fbc8c6a8016da37"
@@ -1452,6 +1560,30 @@
     "assets/pets/gin/skins/s2-old-tom.webp": {
       "size": 192346,
       "sha256": "9bf8407a59824a8a4834f9e1309ea317edb06dac4182d06e98e3d628d92ff8ab"
+    },
+    "assets/pets/gin/stills/s1-base.webp": {
+      "size": 42308,
+      "sha256": "7c81a259d249b195e9e25c54c53e5a5748106b8628ff84f4ba7b0ec9fb754b96"
+    },
+    "assets/pets/gin/stills/s2-contemporary.webp": {
+      "size": 35630,
+      "sha256": "5cc4e1e04af10e61d356803bf6606ec86607a41114fe51c48fd923ccbdde228a"
+    },
+    "assets/pets/gin/stills/s2-flavored.webp": {
+      "size": 37992,
+      "sha256": "cfb7f48dfaf72546ee9463eb688f817acfe91926d65d02b80b3c9a6d284ccc6a"
+    },
+    "assets/pets/gin/stills/s2-house.webp": {
+      "size": 39434,
+      "sha256": "ee5d1c8ddfcd9b0fd99328c0fb413e149858f52d86ba2e0c14c56a735c3671b7"
+    },
+    "assets/pets/gin/stills/s2-london-dry.webp": {
+      "size": 41662,
+      "sha256": "da8fd1aaecbced01b41a30088d0645a07fc68b0f720184e7ded4e50c8df42ad1"
+    },
+    "assets/pets/gin/stills/s2-old-tom.webp": {
+      "size": 43474,
+      "sha256": "c45452ed18ab815b53627a2a58b6daf34d292ea3168829635193cec7556d9d13"
     },
     "assets/pets/rum/egg.webp": {
       "size": 35648,
@@ -1549,6 +1681,34 @@
       "size": 194784,
       "sha256": "1ed9b8366e93c4182bdf769987b1233c66a600c6b26bf70d15e8e72bd3f09053"
     },
+    "assets/pets/rum/stills/s1-base.webp": {
+      "size": 32762,
+      "sha256": "8cd73ea79d61ffa327b7c096be5cf291d00b541063b5df1f34ae02ee4f31c8a2"
+    },
+    "assets/pets/rum/stills/s2-agricole.webp": {
+      "size": 37134,
+      "sha256": "adbb65a7c76e0e1e77b33e1deddf6b6b5a67ba4f734b812e4483f3eb4a278e0a"
+    },
+    "assets/pets/rum/stills/s2-dark.webp": {
+      "size": 39906,
+      "sha256": "6b889968e3ad9e11ef407b79806dc6f40046722d7aaa5a98a5e7cb59edc09a4f"
+    },
+    "assets/pets/rum/stills/s2-gold.webp": {
+      "size": 36132,
+      "sha256": "a7f7cc34056db30e408b314bbc14ef3c43b0b008267b20c7c496a58ef02911b9"
+    },
+    "assets/pets/rum/stills/s2-house.webp": {
+      "size": 37632,
+      "sha256": "06a84ab247249e7b43226c6c1f313e5ded5dd35ad26225f83a1c246ee30b3437"
+    },
+    "assets/pets/rum/stills/s2-spiced.webp": {
+      "size": 37118,
+      "sha256": "6e99ca9482212f60ad497d36496ec5b738097eedaa0726e44f5770ae30dfabb5"
+    },
+    "assets/pets/rum/stills/s2-white.webp": {
+      "size": 39120,
+      "sha256": "f58a91b8dd881ed23b9f5a174098918056e307ffb02c498d528e716ced01344f"
+    },
     "assets/pets/tequila/egg.webp": {
       "size": 28934,
       "sha256": "ce68a4ce7ccd5e66e3c98c559866fcbe196a37870f85408d7385c652787975d1"
@@ -1645,6 +1805,30 @@
       "size": 138598,
       "sha256": "e55540a976406f70903f9b9bb1c4bdb332ab3756bff30c0a3623ac2433cc6615"
     },
+    "assets/pets/tequila/stills/s1-base.webp": {
+      "size": 37144,
+      "sha256": "a276026826882b90eeeeba10da6c19cae7fc461dc47b38a3b2687d40fc3547de"
+    },
+    "assets/pets/tequila/stills/s2-anejo.webp": {
+      "size": 37484,
+      "sha256": "9693cfc4c7ba97b8a1510e891262046a951b4667aab18bec6a2820a27518e8db"
+    },
+    "assets/pets/tequila/stills/s2-blanco.webp": {
+      "size": 36792,
+      "sha256": "c3a0605f2e20a5b7276907cd8656fb342cbc70f53d55fe4803c6bcf04226c57d"
+    },
+    "assets/pets/tequila/stills/s2-house.webp": {
+      "size": 41204,
+      "sha256": "34395309850bb95a394099232b3926ff9b1b680353145243715ef4cf0c0d1d24"
+    },
+    "assets/pets/tequila/stills/s2-mezcal.webp": {
+      "size": 36544,
+      "sha256": "0b87e96508c834ec62814df8fa694c9a7d5c2891b582f49cab846a81b0a7ab68"
+    },
+    "assets/pets/tequila/stills/s2-reposado.webp": {
+      "size": 39050,
+      "sha256": "1e8ddaa548514ceef8f40208ca1b3d874994a38234f3e8f5fcaee59aff399fd1"
+    },
     "assets/pets/vodka/egg.webp": {
       "size": 34338,
       "sha256": "a298fce8731080fb58c40b5e9293f4504a360894270e490bb987459ba7cd262f"
@@ -1736,6 +1920,26 @@
     "assets/pets/vodka/skins/s2-potato.webp": {
       "size": 132350,
       "sha256": "f7a8ff898142e290b8e8e9a634ac476b2d5315085aab3de1176d0ae846efc2b9"
+    },
+    "assets/pets/vodka/stills/s1-base.webp": {
+      "size": 30140,
+      "sha256": "b6a0cb72112a050e7683442e2cb5b3ab4140d33027f747dce4ea67fb91fe1115"
+    },
+    "assets/pets/vodka/stills/s2-flavored.webp": {
+      "size": 28602,
+      "sha256": "99feee25227148d601d53940b35850628d3b4f1e32847f5c62ed12cc168aca40"
+    },
+    "assets/pets/vodka/stills/s2-grain.webp": {
+      "size": 28552,
+      "sha256": "4cd9937d83f3d6302cfb4f349da8a116d14c3fbdfab53fefce63de55b8248961"
+    },
+    "assets/pets/vodka/stills/s2-house.webp": {
+      "size": 29078,
+      "sha256": "b416c5e832137c75d1b64b7d263dddfaa9f61ff7374fa7dec523ec23dbb463f6"
+    },
+    "assets/pets/vodka/stills/s2-potato.webp": {
+      "size": 28130,
+      "sha256": "11430f50119fde1d6c3dbef24ed7d176c88581c01df905a56db9436859d90e9c"
     },
     "assets/pets/whiskey/egg.webp": {
       "size": 39142,
@@ -1849,6 +2053,34 @@
       "size": 170362,
       "sha256": "5b8ca2e74126fbf36c7b83bce5e116b73792af51647deb9596f6b24135294003"
     },
+    "assets/pets/whiskey/stills/s1-base.webp": {
+      "size": 39812,
+      "sha256": "4f12ab767d709b1ff63c317eae07ee918b30aaa9e06e46e79e7ddf05fc912f68"
+    },
+    "assets/pets/whiskey/stills/s2-bourbon.webp": {
+      "size": 34104,
+      "sha256": "5228de8ef86b2b61ac895f90eaa342ccc8b42fbe064f67cc71d17aa20610937e"
+    },
+    "assets/pets/whiskey/stills/s2-house.webp": {
+      "size": 34782,
+      "sha256": "fee6a51a7d2a18bc447ef39c725e8ee0ef7843e085fdbadc1354271780e91534"
+    },
+    "assets/pets/whiskey/stills/s2-irish.webp": {
+      "size": 33220,
+      "sha256": "bdc914f7153a39ef097924e8642a20361ab5db49a5603d5c1ea9c376fe2ea895"
+    },
+    "assets/pets/whiskey/stills/s2-japanese.webp": {
+      "size": 36304,
+      "sha256": "0989661bdce86bdaa28562abd7d05505789b487392f0e8700f0b2a1afe6d5f8d"
+    },
+    "assets/pets/whiskey/stills/s2-rye.webp": {
+      "size": 39544,
+      "sha256": "1349a6c021fa562d28f6219ba94c53219609611b3545be95ff03a8948e782a51"
+    },
+    "assets/pets/whiskey/stills/s2-scotch.webp": {
+      "size": 38326,
+      "sha256": "fc3e1703b1476148f3d860db2e0b05d903c540b234393f5366735b9b068b3878"
+    },
     "assets/pets/wine/egg.webp": {
       "size": 34942,
       "sha256": "64e6ff4a6a9cbbe7a4a02789daedfa7918a29360115a1ed15eb95cc0fbca3345"
@@ -1940,6 +2172,34 @@
     "assets/pets/wine/skins/s2-white.webp": {
       "size": 151156,
       "sha256": "411813b113bab2ec539c53464096795c10061418689e41153b182cf0d008b175"
+    },
+    "assets/pets/wine/stills/s1-base.webp": {
+      "size": 43982,
+      "sha256": "feaa2deec4aaaae60711886a1e4c7dc596b07c084e19f7d546b8a2d65834ec3a"
+    },
+    "assets/pets/wine/stills/s2-dessert.webp": {
+      "size": 41670,
+      "sha256": "cda44756ae1e6b4c52397e5a400ee93065297433384ff6407974d3b785ce77e1"
+    },
+    "assets/pets/wine/stills/s2-house.webp": {
+      "size": 39178,
+      "sha256": "28d0a418c69e1725530c9fd6b88497db961911ec262cc8ed1b67b80da86d36e9"
+    },
+    "assets/pets/wine/stills/s2-red.webp": {
+      "size": 40964,
+      "sha256": "d29df11e182cfbaf0f9ac8a0220789a7823b71e7ea8ead055b81ddc6af8437db"
+    },
+    "assets/pets/wine/stills/s2-rose.webp": {
+      "size": 39612,
+      "sha256": "da9cf92bd64164e273021868696493788c1153250c6eea5ed7cc382dde91a597"
+    },
+    "assets/pets/wine/stills/s2-sparkling.webp": {
+      "size": 48798,
+      "sha256": "9f89d2bf1a1aaf2ad2fb7b663f41275296b0ba72748df4b242d264213ad41c78"
+    },
+    "assets/pets/wine/stills/s2-white.webp": {
+      "size": 40288,
+      "sha256": "bf3381d442d4b1bcf0789827184eb65ed405788396562931ef8c13f20c3f731d"
     },
     "assets/town/buildings/beer.webp": {
       "size": 89576,
