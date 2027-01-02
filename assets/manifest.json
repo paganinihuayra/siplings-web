@@ -261,6 +261,34 @@
       "size": 67986,
       "sha256": "42464aef49574a71c10bad7f9bc7f98b575db3f7c0c90818bf1361d3f59112e5"
     },
+    "assets/eggs/breeding-crack-1.webp": {
+      "size": 41728,
+      "sha256": "e59ffa81a3a94d996561587895eb29cf6926035db4c9b1e7f8f63f2c02ae5d00"
+    },
+    "assets/eggs/breeding-crack-2.webp": {
+      "size": 43552,
+      "sha256": "2cef83402252925fa6fbaca66f80e2c857a30da8ea0ed13fd05268cad90894df"
+    },
+    "assets/eggs/breeding-crack-3.webp": {
+      "size": 48966,
+      "sha256": "b3066197993bd255528a65dbf36c7adb670a3004b3e42b9320f0dc394110f10a"
+    },
+    "assets/eggs/breeding-shell-3.webp": {
+      "size": 16734,
+      "sha256": "164ca44a0b0bc8d97fc2688a11806b766bfd1d31fae56c1b74fd4c0c2f478080"
+    },
+    "assets/eggs/breeding-shell.webp": {
+      "size": 4430,
+      "sha256": "10a86e02c4ae6c777cc3e333159d3ea4b8a3a88b51ee24331055c5361a25327a"
+    },
+    "assets/eggs/breeding-speckles-3.webp": {
+      "size": 7108,
+      "sha256": "588b16ede7ab8738ca87064208f784d43749ef101d6f69e7e2d674de7ffadd6c"
+    },
+    "assets/eggs/breeding-speckles.webp": {
+      "size": 9178,
+      "sha256": "46d96fad9ab894f7cf76ebb5191ac0265a38f276051c7d0dc5e79723beb4b1eb"
+    },
     "assets/eggs/breeding.webp": {
       "size": 48474,
       "sha256": "5b8706eef0eb96faa7df252f4bf4d6fca3dc9b048f07ebf341ccfd8eccc6cf04"
@@ -522,8 +550,8 @@
       "sha256": "aa10ba319461ec74eaad00152a773459148e68ffda313afd504ca80e02333c7d"
     },
     "assets/hybrids/barrelhoot/rig.json": {
-      "size": 103546,
-      "sha256": "a76806eeeebdfad4e5e6c1156c2ddb003799bc4f6786985891fd7b64cb3c3117"
+      "size": 104950,
+      "sha256": "ea6d13dab6697452c6e9c16841ffacbf3a1805ec59ab4947822ae71ffb4bb004"
     },
     "assets/hybrids/barrelhoot/skin.webp": {
       "size": 161756,
@@ -534,8 +562,8 @@
       "sha256": "6d5f4ebff0336ed68f2e01d16435f5dd15bc0443eb70da69f6d96d8d91b2eebd"
     },
     "assets/hybrids/breezehop/rig.json": {
-      "size": 81847,
-      "sha256": "2ba2e079375e97c3e99e7a034ea8782673b058ec3759c877b4d0a812e6a81f84"
+      "size": 83243,
+      "sha256": "bab4b79187438331aea4c916b5f705b25e23c24e6eeab53f95a58952c60d0c2c"
     },
     "assets/hybrids/breezehop/skin.webp": {
       "size": 127794,
@@ -546,8 +574,8 @@
       "sha256": "0a0e0c431fee4723e8cd00fe7ce1b30755c4c77eaae29ac5f92bfef2c81be21b"
     },
     "assets/hybrids/brightquill/rig.json": {
-      "size": 80156,
-      "sha256": "ee0bebd2d4cceab607dcdda864a52dfb420431584bba80ab3a9df520ceb9fb1e"
+      "size": 81564,
+      "sha256": "2fc81769ab29f24eee94d5aa7b60ac8c1f75ccf14e587cb072e72322fc9bc873"
     },
     "assets/hybrids/brightquill/skin.webp": {
       "size": 199838,
@@ -558,8 +586,8 @@
       "sha256": "194812fedfc0081dee02772b9755f2e002cff086bbc60c78cbb9aefa8433b8ee"
     },
     "assets/hybrids/duskfox/rig.json": {
-      "size": 114991,
-      "sha256": "fcca27c329c4148aa62164a19fe4077d4f4a47aad5ccb68cecdfb009de28b807"
+      "size": 116343,
+      "sha256": "fa2ff289066c5cb3861a6ead45fdd8acb625df08336980587fc47faf325a270f"
     },
     "assets/hybrids/duskfox/skin.webp": {
       "size": 197644,
@@ -570,8 +598,8 @@
       "sha256": "54ff0b21ac9db8dc6f057dce51d93ade2025c80ff162cda6c57919269cfbcf0e"
     },
     "assets/hybrids/frillfox/rig.json": {
-      "size": 113129,
-      "sha256": "bb1774cd127183612e1d881fb7b5a8260556c5bdbef9e737923984c8ba5a0adb"
+      "size": 114595,
+      "sha256": "bf30283eba874d7340348fbff889627161c007c73fc234838cb11a7aab671cf9"
     },
     "assets/hybrids/frillfox/skin.webp": {
       "size": 194488,
@@ -582,8 +610,8 @@
       "sha256": "f3212fd71d81edb8677791d8b1f34bdf8f3a9b712074fbcda20a2b07af9bd7ce"
     },
     "assets/hybrids/frostcub/rig.json": {
-      "size": 100054,
-      "sha256": "76eb44dafe38c5fba09fbdb065dd6b2293be5c43a4240dbf0ba63db945087255"
+      "size": 101462,
+      "sha256": "663a2c8e9895b032dcfd9a79e4f462863107843d3e97b9fdbc9db12ecdf48ecb"
     },
     "assets/hybrids/frostcub/skin.webp": {
       "size": 131202,
@@ -594,8 +622,8 @@
       "sha256": "c1edc985aa605b70c24a2da8a7d9e7e08954a98a34dcc4d9a2e82f3c7c321326"
     },
     "assets/hybrids/frostquill/rig.json": {
-      "size": 64324,
-      "sha256": "46fbc5dfc3607d7d4377e6dda2f49302856a07c9dc3c0dc5cec46cddf2c330b8"
+      "size": 65730,
+      "sha256": "6fc1b119dd7d635c98e8b0326222d00e52da50a32b394026bd320ce0064b160f"
     },
     "assets/hybrids/frostquill/skin.webp": {
       "size": 134728,
@@ -606,8 +634,8 @@
       "sha256": "3e4827d1cadb5d69cbc503b6ec44ced4b05cda2c607ab7fa8a485f15ade079e8"
     },
     "assets/hybrids/gillybear/rig.json": {
-      "size": 113982,
-      "sha256": "c0f2797eb2b87b2458bbfe9d712dd82a3c23d925a1b0f0c43be0940b18b5685a"
+      "size": 115496,
+      "sha256": "fccd5e4c8d5ab7fc56ebe826ab4b0596a58da015802ff249620c685b29fee3b7"
     },
     "assets/hybrids/gillybear/skin.webp": {
       "size": 171198,
@@ -618,8 +646,8 @@
       "sha256": "77c9c01c4ab7c35d856592e2fd79eb8bc547ceef79ac2df0deed36b5c4c8c291"
     },
     "assets/hybrids/lumikit/rig.json": {
-      "size": 104347,
-      "sha256": "8c7b37858aaff7801258357007f7ac5af7b6166be3fefb6e905e0ad1a3c8fe16"
+      "size": 105691,
+      "sha256": "4118c2bda3da838029fa70baaceb2f250ca6b4daa7186dac9c0117794d49c3ec"
     },
     "assets/hybrids/lumikit/skin.webp": {
       "size": 173420,
@@ -630,8 +658,8 @@
       "sha256": "3522fe809169e3b91dd212d5e4c908c86de15185e6f2fb104991b69dd43944b3"
     },
     "assets/hybrids/moonfrill/rig.json": {
-      "size": 85348,
-      "sha256": "de785e91cd00db4cd27b30348cdcc6c9cf2fdc1db036aee686bb09a830c25bec"
+      "size": 86872,
+      "sha256": "77ea373b26d8e8be83672a0de77744059782dd70c3a348937fc9183e8a9f0803"
     },
     "assets/hybrids/moonfrill/skin.webp": {
       "size": 193574,
@@ -642,8 +670,8 @@
       "sha256": "18083c29e9d7d0cf1e5d9132662223d06026c3c1b68feb8ba5a461fd73d0d203"
     },
     "assets/hybrids/plumefox/rig.json": {
-      "size": 115596,
-      "sha256": "4b4440f9e824512fa396d87ecbe2ab9f847fec2caab61c346e0a0faa3bcfc4a6"
+      "size": 116948,
+      "sha256": "06a2a169c9a19e12a6b953d68f9983ea84d27857669e94ea3913872673f61823"
     },
     "assets/hybrids/plumefox/skin.webp": {
       "size": 196026,
@@ -653,9 +681,21 @@
       "size": 33434,
       "sha256": "c4c7ce410049a8882457e9f724acb50076547bfac9f0014d911e9713611fc031"
     },
+    "assets/hybrids/pricklotl/rig.json": {
+      "size": 57429,
+      "sha256": "666f04124fe78d84801b03d046eafaa8f7c7a8633b9edd6f1a5c873e6e061099"
+    },
+    "assets/hybrids/pricklotl/skin.webp": {
+      "size": 128948,
+      "sha256": "94e02a285e1d30965273e8e92a24692b7ba9e0c0a9a40092e713bca1f6d9d793"
+    },
+    "assets/hybrids/pricklotl/tint.webp": {
+      "size": 12322,
+      "sha256": "aac9812ea9373dd24f39acb0cb5311673c403bc0c4e6150079627b37de7f78c3"
+    },
     "assets/hybrids/quillowl/rig.json": {
-      "size": 97823,
-      "sha256": "212def9632b9069b67a8b2ac7b56a55fc005edb79a8e5f754878c57be642d710"
+      "size": 99231,
+      "sha256": "b3bbfc94f001ff627e7ad864119636cf39d50f86a0e96b61eaab25c42c238b05"
     },
     "assets/hybrids/quillowl/skin.webp": {
       "size": 189254,
@@ -666,8 +706,8 @@
       "sha256": "f0c60f9bd924a66bba0e6adeed6afee105676e4cc4f2da2b0ca7ebe8e7e2a976"
     },
     "assets/hybrids/rosequill/rig.json": {
-      "size": 111229,
-      "sha256": "cd4869e3ba46b01b9ffb1ef918d79150c75189a01126b7ea18e5d0607f84ceaf"
+      "size": 112639,
+      "sha256": "462e48231fd04b7b1f37254391bae3465c0fee2ecf31c12ae2d2e8c8e184d560"
     },
     "assets/hybrids/rosequill/skin.webp": {
       "size": 227882,
@@ -678,8 +718,8 @@
       "sha256": "b59565f036664fb6a03aec7403dcdd8c0cd894efc251f1e640867b5da90d88e4"
     },
     "assets/hybrids/sailcub/rig.json": {
-      "size": 102793,
-      "sha256": "c9f9ea6229baedab20c3d6043d997de07390eb611158e61fdabd348300f9d088"
+      "size": 104197,
+      "sha256": "dd318a89d7c77ce4e916fe5946155cfa69b7b792e19a67cbff13fa999e8149be"
     },
     "assets/hybrids/sailcub/skin.webp": {
       "size": 152864,
@@ -690,8 +730,8 @@
       "sha256": "71a78f137624ec928c12743f5698f304d6dfc9011595173ba823ca4a70f3214e"
     },
     "assets/hybrids/seahoot/rig.json": {
-      "size": 84944,
-      "sha256": "b96bea84c0208eca563ed68b919c7a62900e9401b269eacb08f5564d128d5716"
+      "size": 86332,
+      "sha256": "c3dd330348283f4bc11698c36b44ff1e0b91d7799a84d1d7c2b412244e8d9451"
     },
     "assets/hybrids/seahoot/skin.webp": {
       "size": 171958,
@@ -702,8 +742,8 @@
       "sha256": "c9291ce7d1f27f0e08355c8168bae51a4326749b9e1970d9729dfda0662bb6a7"
     },
     "assets/hybrids/snowhoot/rig.json": {
-      "size": 89956,
-      "sha256": "9b448aeb4e484339ec2755613314a44bd0c8c9682cf6e8d08c7a0dab81664e4b"
+      "size": 91366,
+      "sha256": "e2780b9c598b7e34a4e130e9e0c839af690a8ec908460ec7a5565a19f65d38c7"
     },
     "assets/hybrids/snowhoot/skin.webp": {
       "size": 148954,
@@ -714,8 +754,8 @@
       "sha256": "9d2d5f013f2d8481af03f1d6bc0d4b8c3f2489c9cd8fbc1589f2090dbf1a4f04"
     },
     "assets/hybrids/snowlotl/rig.json": {
-      "size": 113812,
-      "sha256": "c7e06e81f4512b730723b7b61e3d0881fd265b77b62ad17749a40ea97d157f7a"
+      "size": 115219,
+      "sha256": "78a635a24df78475fb1a857a31927f681814fd637d1fcc0dc0b917852f83ab42"
     },
     "assets/hybrids/snowlotl/skin.webp": {
       "size": 242390,
@@ -726,8 +766,8 @@
       "sha256": "05de26c51a19b9b4cbaa3d376921d52422887e22aa7c95c8f3aacd05759bb3a8"
     },
     "assets/hybrids/thistlecub/rig.json": {
-      "size": 117430,
-      "sha256": "bf925bfaaebf3418cfc13813a6700d63fc12504b421ca451d38f969254d18ead"
+      "size": 118838,
+      "sha256": "22751582d8b974f1dd8950f41b46cbc1086d8a846a21b099caac11e25d6b1cc7"
     },
     "assets/hybrids/thistlecub/skin.webp": {
       "size": 153774,
@@ -738,8 +778,8 @@
       "sha256": "f7c442ba3b9f92353f3e9a02456cef18fac2ff1f44beca58d9aed51d81735d55"
     },
     "assets/hybrids/vinecub/rig.json": {
-      "size": 117063,
-      "sha256": "627f721f93a542f40ed75be72d79733297bcc1c6fa6434e2034bffeeac601d0a"
+      "size": 118475,
+      "sha256": "3013870758a1a0a57c276cb5dd61437cbc9f3bc590ec0b9fbb02e3074f4947e4"
     },
     "assets/hybrids/vinecub/skin.webp": {
       "size": 179384,
